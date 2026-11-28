@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude API 报错与迁移 | OpenLux API 实战指南"
-description: "Claude API 报错与迁移：共 32 篇，按发布时间从新到旧排列。"
+description: "Claude API 报错与迁移：共 33 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-api/
 ---
 
 # Claude API 报错与迁移
 
-共 32 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 33 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-11-29 · [Claude API 开结构化输出或 strict 工具报 400「Schema is too complex for compilation」「Unsupported regex feature in pattern field」怎么办：Schema 限制与改法](https://a37836323.github.io/openlux-api-guides/news/claude-api-400-structured-outputs-schema-too-complex-regex-fix/)：Claude API 开启结构化输出（output_config.format）或 strict 工具后报 400「Schema is too complex for compilation」「Unsupported regex feature in pattern field」「Invalid regex in pattern field」时，按官方文档对照不支持的 Schema 特性、正则范围和 20/24/16 复杂度上限逐项修改。
 - 2026-11-28 · [Claude API 报 400「"thinking.type.enabled" is not supported for this model」或「adaptive thinking is not supported on this model」怎么办：按模型选 adaptive 还是 enabled，budget_tokens 换成 effort](https://a37836323.github.io/openlux-api-guides/news/claude-api-400-thinking-type-enabled-not-supported-fix/)：Claude API 报 400「"thinking.type.enabled" is not supported for this model」或「adaptive thinking is not supported on this model」时，按官方对照表判断模型支持 adaptive 还是 extended 思考，把 budget_tokens 改成 output_config.effort，或在旧模型上保留 enabled，并处理 disabled、between_tools 相近报错。
 - 2026-11-27 · [Claude API 在浏览器里直接调用报 CORS 错误或 401「CORS requests are not allowed for this Organization」怎么办：dangerouslyAllowBrowser、请求头与改走后端](https://a37836323.github.io/openlux-api-guides/news/claude-api-browser-cors-requests-not-allowed-fix/)：Claude API 在网页前端直接调用报 CORS 错误或 401「CORS requests are not allowed for this Organization」怎么办：按官方鉴权文档区分缺少 anthropic-dangerous-direct-browser-access 头、TypeScript SDK 的 dangerouslyAllowBrowser、零数据保留等组织设置禁止浏览器直连，以及后端转发透传 Origin 头仍被拒的改法，附 curl 加 Origin 复现验证。
 - 2026-11-25 · [Claude 桌面版怎么接入 Claude 中转 API：开发者模式、Configure Third-Party Inference、网关地址、Key 与模型设置](https://a37836323.github.io/openlux-api-guides/news/claude-desktop-relay-api-third-party-inference-gateway-setup/)：Claude 桌面版（Claude Desktop）接 Claude 中转 API：不登录 Anthropic 账号，开开发者模式进 Developer → Configure Third-Party Inference，Inference provider 选 Gateway，Gateway base URL 填 https://api.openlux.ai（不带 /v1）、Gateway API key 填令牌，Apply Changes 后重启；附模型自动发现与 inferenceModels、诊断报告核对、Auto 模式与 401、404、证书报错排查。
