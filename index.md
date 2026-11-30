@@ -70,7 +70,7 @@ permalink: /
 - [Claude API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/claude-api/)（35 篇）
 - [OpenAI API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/openai-api/)（46 篇）
 - [Gemini API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/gemini-api/)（24 篇）
-- [其他模型与通用实践](https://a37836323.github.io/openlux-api-guides/topics/general/)（37 篇）
+- [其他模型与通用实践](https://a37836323.github.io/openlux-api-guides/topics/general/)（38 篇）
 - [全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
 ## 基础指南
@@ -82,6 +82,7 @@ permalink: /
 
 ## 最新 API 与模型动态
 
+- 2026-12-01 · [Olmicro 2.7B 跑 64K 上下文要多少显存？](./news/olmicro-2-7b-64k-context-memory/)
 - 2026-11-30 · [Claude API 报 400「You have reached your specified API usage limits」怎么办：自设消费限额、工作区限额与 429 月度上限怎么区分](./news/claude-api-400-specified-api-usage-limits-fix/)
 - 2026-11-30 · [Open WebUI 图片生成怎么接中转 API：Images & Videos 添加 OpenAI 兼容连接、URL、Key 与 gpt-image 模型设置](./news/open-webui-relay-image-generation-gpt-image-setup/)
 - 2026-11-30 · [为什么 Claude Enterprise Analytics API 的 web_search_count 变高了？历史报表要不要重拉？](./news/claude-enterprise-analytics-api-counts-changed/)
