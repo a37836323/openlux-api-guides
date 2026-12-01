@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "客户端接入：Cline、Codex CLI、Cherry Studio、n8n 等 | OpenLux API 实战指南"
-description: "客户端接入：Cline、Codex CLI、Cherry Studio、n8n 等：共 33 篇，按发布时间从新到旧排列。"
+description: "客户端接入：Cline、Codex CLI、Cherry Studio、n8n 等：共 34 篇，按发布时间从新到旧排列。"
 permalink: /topics/clients/
 ---
 
 # 客户端接入：Cline、Codex CLI、Cherry Studio、n8n 等
 
-共 33 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 34 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-02 · [LobeHub 知识库怎么接中转 API 的嵌入模型：DEFAULT_FILES_CONFIG、OPENAI_PROXY_URL 与 text-embedding-3 设置](https://a37836323.github.io/openlux-api-guides/news/lobehub-relay-embedding-knowledge-base-setup/)：自部署 LobeHub 知识库怎么把向量化改走 OpenAI 兼容中转 API：OPENAI_PROXY_URL 或 AI 服务商代理地址填 /v1，DEFAULT_FILES_CONFIG 与「文件与知识库向量化」指定 text-embedding-3 模型，附取值顺序、验证命令和 401、404、模型不存在等报错处理。
 - 2026-11-30 · [Open WebUI 图片生成怎么接中转 API：Images & Videos 添加 OpenAI 兼容连接、URL、Key 与 gpt-image 模型设置](https://a37836323.github.io/openlux-api-guides/news/open-webui-relay-image-generation-gpt-image-setup/)：Open WebUI 图片生成接中转 API：在 Images & Videos 打开 Image Generation，添加 OpenAI compatible 连接，填 URL（以一个 /v1 结尾）、Key、gpt-image 模型 ID 与 Access，再在对话 + 菜单打开 Image；附 401、404 Invalid URL、看不到 Image 开关等常见问题改法。
 - 2026-11-23 · [n8n 知识库（RAG）怎么接中转 API 的嵌入模型：Embeddings OpenAI 节点、Base URL、text-embedding-3 与 Dimensions 设置](https://a37836323.github.io/openlux-api-guides/news/n8n-relay-embeddings-openai-vector-store-setup/)：n8n 知识库（RAG）接中转 API 的嵌入模型：OpenAI 凭据 Base URL 填 https://api.openlux.ai/v1，Embeddings OpenAI 节点选 text-embedding-3-small/large；中转地址下模型下拉框会混进对话模型，写入和查询要用同一模型和维度，Dimensions 与向量库维度一致；附 401、404、维度不一致、超出 token 上限的排查。
 - 2026-11-21 · [Cherry Studio 知识库怎么接中转 API 的嵌入模型：添加 text-embedding-3、选嵌入模型与重建知识库，资料一直处理中怎么办](https://a37836323.github.io/openlux-api-guides/news/cherry-studio-relay-embedding-knowledge-base-setup/)：Cherry Studio 知识库接中转 API 嵌入模型的设置步骤：在模型服务里添加 text-embedding-3、创建知识库时选嵌入模型、换模型要重建，以及资料一直处理中、知识库入口不可用、召回无结果的排查。
