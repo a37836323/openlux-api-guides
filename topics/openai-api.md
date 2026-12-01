@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "OpenAI API 报错与迁移 | OpenLux API 实战指南"
-description: "OpenAI API 报错与迁移：共 48 篇，按发布时间从新到旧排列。"
+description: "OpenAI API 报错与迁移：共 49 篇，按发布时间从新到旧排列。"
 permalink: /topics/openai-api/
 ---
 
 # OpenAI API 报错与迁移
 
-共 48 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 49 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-02 · [OpenAI Responses API 报 400「Previous response with id 'resp_…' not found」怎么办：store、30 天保存期、WebSocket 缓存与手动回传历史逐项排查](https://a37836323.github.io/openlux-api-guides/news/openai-responses-previous-response-not-found-fix/)：OpenAI Responses API 用 previous_response_id 续接时报 400「Previous response with id not found」（previous_response_not_found）的原因与改法：store=false 与 ZDR 不保存响应、30 天保存期、WebSocket 连接缓存与 60 分钟上限，按官方文档改为保存响应或手动回传含加密推理项的完整历史。
 - 2026-12-01 · [OpenAI Batch API 任务 failed、expired 或结果里报 batch_expired 怎么办：输入文件校验、24 小时窗口与错误文件逐项排查](https://a37836323.github.io/openlux-api-guides/news/openai-batch-api-failed-expired-batch-expired-fix/)：OpenAI Batch API 批次状态变成 failed、expired，或错误文件里出现 batch_expired 怎么办：按官方文档看 errors 行号改输入文件，取回已完成结果只补跑过期请求，用 custom_id 对结果，并区分 Batch/Background 排队额度。
 - 2026-12-01 · [OpenAI Agents SDK 怎么接入 OpenAI 兼容中转 API：set_default_openai_client、Base URL、Key 与模型设置，追踪报 401 怎么办](https://a37836323.github.io/openlux-api-guides/news/openai-agents-sdk-relay-api-base-url-setup/)：Python 版 OpenAI Agents SDK 接 OpenAI 兼容中转 API：用 OPENAI_BASE_URL 或 set_default_openai_client 改 Base URL 和 Key，Claude、Qwen 切 Chat Completions，追踪报 401 时关闭 Tracing，附验证方法与常见报错对照。
 - 2026-11-23 · [OpenAI Embeddings 接口报 400、输入太长或数组超限怎么办：单条 8192 token、一次 2048 条、每请求 30 万 token 与空字符串逐项排查](https://a37836323.github.io/openlux-api-guides/news/openai-embeddings-400-input-too-long-8192-token-fix/)：OpenAI Embeddings 接口报 400 / BadRequestError、输入太长怎么办：按官方 API 参考核对单条 8192 token、不能是空字符串、数组最多 2048 项、单请求合计 30 万 token 四条限制，用 tiktoken cl100k_base 计数、切分与分批发送，dimensions 只支持 text-embedding-3 及之后模型。
