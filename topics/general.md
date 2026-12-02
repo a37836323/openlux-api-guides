@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "其他模型与通用实践 | OpenLux API 实战指南"
-description: "其他模型与通用实践：共 38 篇，按发布时间从新到旧排列。"
+description: "其他模型与通用实践：共 39 篇，按发布时间从新到旧排列。"
 permalink: /topics/general/
 ---
 
 # 其他模型与通用实践
 
-共 38 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 39 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-03 · [在 Amazon Bedrock 部署 Claude Managed Agents，谁运行、谁计费、谁控制访问？](https://a37836323.github.io/openlux-api-guides/news/amazon-bedrock-claude-managed-agents-iam-billing/)：Claude Managed Agents 已在 Amazon Bedrock 开放 beta：AWS 负责运行和计费，访问权限由 AWS IAM 控制。
 - 2026-12-01 · [Olmicro 2.7B 跑 64K 上下文要多少显存？](https://a37836323.github.io/openlux-api-guides/news/olmicro-2-7b-64k-context-memory/)：Olmicro 提供 275M 至 2.7B 五种开放基础模型；2.7B 在 64K 上下文下估算仅需 1.55 GiB 上下文内存，并开放模型、数据与代码。
 - 2026-11-29 · [smolagents 怎么接入 OpenAI 兼容中转 API 调用 GPT、Claude 模型：OpenAIModel 的 api_base、Key 与模型设置](https://a37836323.github.io/openlux-api-guides/news/smolagents-openaimodel-relay-api-base-url-setup/)：smolagents 接入 OpenAI 兼容中转 API 的配置步骤：安装 openai 扩展，用 OpenAIModel（旧名 OpenAIServerModel）填 api_base（带 /v1）、api_key 与模型 ID，先 curl 验证再交给 CodeAgent，附模型接口类型选择和 401、404、stop 参数等报错对照。
 - 2026-11-28 · [Hugging Face Chat UI 怎么接入 OpenAI 兼容中转 API：OPENAI_BASE_URL、Key 与模型设置（npm / Docker）](https://a37836323.github.io/openlux-api-guides/news/huggingface-chat-ui-relay-api-openai-base-url-setup/)：Hugging Face Chat UI 自部署时怎么接 OpenAI 兼容中转 API：OPENAI_BASE_URL 填带 /v1 的地址、OPENAI_API_KEY 填令牌，npm 与 Docker 两种写法，MODELS 打开图片和工具，以及模型不加载、401、404、403 的排查。
