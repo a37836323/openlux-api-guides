@@ -115,11 +115,11 @@ OpenLux 上的 Claude 模型同时标了 `anthropic` 和 `openai` 两种接口�
 
 ## 同专题文章
 
+- [Jetson Orin Nano 8GB 跑 π0.5 内存不足：如何改用 Ash 在 TensorRT 部署？](https://a37836323.github.io/openlux-api-guides/news/jetson-orin-nano-8gb-pi05-out-of-memory-ash/)
 - [在 Amazon Bedrock 部署 Claude Managed Agents，谁运行、谁计费、谁控制访问？](https://a37836323.github.io/openlux-api-guides/news/amazon-bedrock-claude-managed-agents-iam-billing/)
 - [Olmicro 2.7B 跑 64K 上下文要多少显存？](https://a37836323.github.io/openlux-api-guides/news/olmicro-2-7b-64k-context-memory/)
 - [smolagents 怎么接入 OpenAI 兼容中转 API 调用 GPT、Claude 模型：OpenAIModel 的 api_base、Key 与模型设置](https://a37836323.github.io/openlux-api-guides/news/smolagents-openaimodel-relay-api-base-url-setup/)
 - [Hugging Face Chat UI 怎么接入 OpenAI 兼容中转 API：OPENAI_BASE_URL、Key 与模型设置（npm / Docker）](https://a37836323.github.io/openlux-api-guides/news/huggingface-chat-ui-relay-api-openai-base-url-setup/)
 - [LangChain OpenAIEmbeddings 怎么接中转 API 的嵌入模型：base_url、check_embedding_ctx_length、text-embedding-3 与 dimensions 设置](https://a37836323.github.io/openlux-api-guides/news/langchain-openaiembeddings-relay-api-base-url-setup/)
-- [LangChain 怎么接入 OpenAI 兼容中转 API：ChatOpenAI、init_chat_model 的 base_url、Key 与模型设置](https://a37836323.github.io/openlux-api-guides/news/langchain-chatopenai-relay-api-base-url-setup/)
 
 [查看「其他模型与通用实践」全部文章](https://a37836323.github.io/openlux-api-guides/topics/general/) · [全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
