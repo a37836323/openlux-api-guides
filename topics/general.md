@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "其他模型与通用实践 | OpenLux API 实战指南"
-description: "其他模型与通用实践：共 41 篇，按发布时间从新到旧排列。"
+description: "其他模型与通用实践：共 42 篇，按发布时间从新到旧排列。"
 permalink: /topics/general/
 ---
 
 # 其他模型与通用实践
 
-共 41 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 42 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-06 · [Qwen4 工具调用不生效：如何用 vLLM 部署 Qwen4-35B-A3B 的 OpenAI 兼容 API 并设置 `reasoning_effort`？](https://a37836323.github.io/openlux-api-guides/news/qwen4-vllm-tool-calling-reasoning/)：使用官方 Qwen4 vLLM 镜像部署模型，配置工具调用，并通过请求参数调整推理强度。
 - 2026-12-05 · [Jetson Orin Nano 8GB 跑 π0.5 内存不足：如何改用 Ash 在 TensorRT 部署？](https://a37836323.github.io/openlux-api-guides/news/jetson-orin-nano-8gb-pi05-out-of-memory-ash/)：π0.5 全精度在 Jetson Orin Nano Super 8GB 中无法装入；Ash 两个版本可用 TensorRT 运行，约占 2.9GB。
 - 2026-12-04 · [LangChain ChatAnthropic 怎么接入 Claude 中转 API：base_url、ANTHROPIC_API_URL、Key 与模型设置](https://a37836323.github.io/openlux-api-guides/news/langchain-chatanthropic-relay-api-base-url-setup/)：LangChain ChatAnthropic 接 Claude 中转 API：base_url 或 ANTHROPIC_API_URL / ANTHROPIC_BASE_URL 填 https://api.openlux.ai（不带 /v1），api_key 放中转令牌，附环境变量优先级、init_chat_model 写法、验证方法和 401、404、采样参数 400 等报错对照。
 - 2026-12-03 · [在 Amazon Bedrock 部署 Claude Managed Agents，谁运行、谁计费、谁控制访问？](https://a37836323.github.io/openlux-api-guides/news/amazon-bedrock-claude-managed-agents-iam-billing/)：Claude Managed Agents 已在 Amazon Bedrock 开放 beta：AWS 负责运行和计费，访问权限由 AWS IAM 控制。
