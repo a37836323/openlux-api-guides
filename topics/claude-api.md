@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude API 报错与迁移 | OpenLux API 实战指南"
-description: "Claude API 报错与迁移：共 37 篇，按发布时间从新到旧排列。"
+description: "Claude API 报错与迁移：共 38 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-api/
 ---
 
 # Claude API 报错与迁移
 
-共 37 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 38 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-06 · [Claude API 返回的 thinking 是空字符串、看不到思考过程怎么办：display 默认 omitted，改 summarized 或 updates](https://a37836323.github.io/openlux-api-guides/news/claude-api-thinking-empty-display-omitted-fix/)：Claude API 返回的 thinking 块里 thinking 是空字符串、只有 signature，或整轮没有思考块怎么办：按官方排错页说明，新模型 display 默认 omitted，改 summarized 看思考摘要、用 updates 看工具调用间进度，附各模型默认值、流式事件、计费与回传注意事项。
 - 2026-12-03 · [Claude API 报 403「The account linked to this API key does not have permission for this endpoint」怎么办：工作区角色、Key 归属与 402 billing_error 逐项排查](https://a37836323.github.io/openlux-api-guides/news/claude-api-403-permission-error-402-billing-error-fix/)：Claude API 报 403 permission_error「The account linked to this API key does not have permission for this endpoint」怎么办：按官方文档区分 401/402/403/404，检查工作区角色、Key 类型与范围、Admin API 凭据、Google Cloud 上的 403，402 billing_error 查付款信息，并用 anthropic-workspace-id 响应头验证。
 - 2026-12-03 · [Anthropic Python SDK 怎么接入 Claude 中转 API：base_url、ANTHROPIC_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/anthropic-python-sdk-relay-api-base-url-setup/)：Anthropic Python SDK（pip install anthropic）接 Claude 中转 API：base_url 或 ANTHROPIC_BASE_URL 填 https://api.openlux.ai（不带 /v1），ANTHROPIC_API_KEY 放中转令牌，附凭据优先级、代理设置、验证方法和 401、404、超时等报错对照。
 - 2026-11-30 · [Claude API 报 400「You have reached your specified API usage limits」怎么办：自设消费限额、工作区限额与 429 月度上限怎么区分](https://a37836323.github.io/openlux-api-guides/news/claude-api-400-specified-api-usage-limits-fix/)：Claude API 返回 400 invalid_request_error，消息为 You have reached your specified API usage limits 或 specified workspace API usage limits 时，说明撞上了自设的组织或工作区月度消费限额。本文按官方文档讲清它和 429 enforced_spend_limit_reached 的区别、如何确认工作区、在 Spend limits 页调高限额，以及代码里如何停止重试。
