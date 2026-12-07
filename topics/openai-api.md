@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "OpenAI API 报错与迁移 | OpenLux API 实战指南"
-description: "OpenAI API 报错与迁移：共 52 篇，按发布时间从新到旧排列。"
+description: "OpenAI API 报错与迁移：共 53 篇，按发布时间从新到旧排列。"
 permalink: /topics/openai-api/
 ---
 
 # OpenAI API 报错与迁移
 
-共 52 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 53 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-07 · [OpenAI API 流式输出 usage 是 null、拿不到 token 用量怎么办：Chat Completions 加 stream_options.include_usage，Responses 看 response.completed](https://a37836323.github.io/openlux-api-guides/news/openai-api-stream-usage-null-include-usage-fix/)：OpenAI API 开了 stream 以后 usage 为 null、拿不到 token 用量：Chat Completions 要加 stream_options.include_usage，用量在 [DONE] 前 choices 为空的最后一块；Responses 看 response.completed 的 response.usage。附 IndexError、提前 break、流中断和中转地址的排查方法。
 - 2026-12-06 · [OpenAI Node.js / TypeScript SDK 怎么接入 OpenAI 兼容中转 API：baseURL、OPENAI_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/openai-node-sdk-relay-api-base-url-setup/)：用官方 openai npm 包（Node.js / TypeScript）接 OpenAI 兼容中转 API：baseURL 与 OPENAI_BASE_URL 怎么填、Key 与模型怎么选、用 models.list 验证，以及 401 Invalid token、404 Invalid URL、Missing credentials 等报错排查。
 - 2026-12-05 · [OpenAI Python SDK 怎么接入 OpenAI 兼容中转 API：base_url、OPENAI_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/openai-python-sdk-relay-api-base-url-setup/)：用 OpenAI 官方 Python SDK 接入 OpenAI 兼容中转 API：base_url 或 OPENAI_BASE_URL 写到 /v1、换成中转 Key、用 client.models.list() 验证，按模型支持接口选 Chat Completions 或 Responses，401、404、429、连接超时逐项排查。
 - 2026-12-04 · [OpenAI 图片生成报 400「moderation_blocked」「image_generation_user_error」怎么办：看 moderation_stage 判断是提示词还是生成图被拦，再改请求](https://a37836323.github.io/openlux-api-guides/news/openai-image-api-moderation-blocked-fix/)：OpenAI GPT Image 生成或编辑图片报 400 moderation_blocked、image_generation_user_error 的原因与改法：按 moderation_details 的 moderation_stage（input/output/unknown）和 categories 判断是提示词、输入图片还是生成图被拦，不要原样重试；moderation 参数 auto 与 low 的区别、safety_identifier 和错误处理代码，均依据 OpenAI 官方图片生成指南与 Images API 参考。
