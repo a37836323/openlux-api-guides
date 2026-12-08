@@ -65,7 +65,7 @@ permalink: /
 
 ## 按专题浏览
 
-- [Claude Code 接入与报错](https://a37836323.github.io/openlux-api-guides/topics/claude-code/)（6 篇）
+- [Claude Code 接入与报错](https://a37836323.github.io/openlux-api-guides/topics/claude-code/)（7 篇）
 - [客户端接入：Cline、Codex CLI、Cherry Studio、n8n 等](https://a37836323.github.io/openlux-api-guides/topics/clients/)（34 篇）
 - [Claude API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/claude-api/)（40 篇）
 - [OpenAI API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/openai-api/)（53 篇）
@@ -82,6 +82,7 @@ permalink: /
 
 ## 最新 API 与模型动态
 
+- 2026-12-08 · [Claude Code 报「Prompt is too long」「Context limit reached」怎么办：/context 查占用、/compact 压缩与中转模型的上下文窗口设置](./news/claude-code-prompt-is-too-long-context-limit-fix/)
 - 2026-12-08 · [LangChain.js 怎么接入 OpenAI 兼容中转 API：ChatOpenAI 的 configuration.baseURL、Key 与模型设置，报 401、404 怎么办](./news/langchainjs-chatopenai-relay-api-baseurl-setup/)
 - 2026-12-08 · [Gemini API 如何在不中断提示缓存的情况下更新系统指令和工具？](./news/gemini-api-mid-conversation-system-input-tools/)
 - 2026-12-07 · [OpenAI API 流式输出 usage 是 null、拿不到 token 用量怎么办：Chat Completions 加 stream_options.include_usage，Responses 看 response.completed](./news/openai-api-stream-usage-null-include-usage-fix/)
