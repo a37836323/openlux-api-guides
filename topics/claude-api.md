@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude API 报错与迁移 | OpenLux API 实战指南"
-description: "Claude API 报错与迁移：共 41 篇，按发布时间从新到旧排列。"
+description: "Claude API 报错与迁移：共 42 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-api/
 ---
 
 # Claude API 报错与迁移
 
-共 41 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 42 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-10 · [Claude Admin API 密钥如何访问多个组织？创建入口和现有密钥处理方式](https://a37836323.github.io/openlux-api-guides/news/claude-admin-api-key-cross-organization/)：确认跨组织密钥的创建条件和入口，并区分新旧密钥的访问范围。
 - 2026-12-09 · [Claude API 用 web_search、代码执行时回答没写完、stop_reason 是 pause_turn 怎么办：把 content 原样回传续上，tools、container 不能变](https://a37836323.github.io/openlux-api-guides/news/claude-api-pause-turn-server-tools-continue-fix/)：Claude API 用 web search、web fetch、代码执行等服务端工具时返回 stop_reason: pause_turn、回答没写完的处理：服务端循环默认 10 次迭代上限，按官方写法把 content 原样回传、tools 不变、不加 user 消息、带回 container ID，并列出丢 encrypted_content、漏掉暂停响应导致 400 等 6 个常见错误写法与验证方法。
 - 2026-12-07 · [Anthropic TypeScript SDK 怎么接入 Claude 中转 API：baseURL、ANTHROPIC_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/anthropic-typescript-sdk-relay-api-base-url-setup/)：用官方 npm 包 @anthropic-ai/sdk（Node.js / TypeScript）接 Claude 中转 API：baseURL 或 ANTHROPIC_BASE_URL 填 https://api.openlux.ai（不带 /v1），apiKey 放中转令牌，附凭据读取顺序、代理设置、验证方法和 401、404、Could not resolve authentication method 等报错对照。
 - 2026-12-07 · [Terraform 管理 Claude Platform 时找不到资源怎么办？工作区、服务账号和 Managed Agents 支持范围说明](https://a37836323.github.io/openlux-api-guides/news/claude-terraform-provider-beta-setup/)：Claude 发布 Terraform Provider Beta，可将工作区、服务账号及 Managed Agents 资源纳入基础设施即代码管理。
