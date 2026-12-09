@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "其他模型与通用实践 | OpenLux API 实战指南"
-description: "其他模型与通用实践：共 44 篇，按发布时间从新到旧排列。"
+description: "其他模型与通用实践：共 45 篇，按发布时间从新到旧排列。"
 permalink: /topics/general/
 ---
 
 # 其他模型与通用实践
 
-共 44 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 45 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-10 · [Qwen Code 怎么接入 OpenAI 兼容中转 API：settings.json 的 modelProviders、baseUrl、envKey 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/qwen-code-relay-api-model-providers-setup/)：Qwen Code 接 OpenAI 兼容中转 API：在 ~/.qwen/settings.json 的 modelProviders.openai 里配置 baseUrl、envKey 与模型 ID，Key 放 .env，用 /model 切换，附 401、404、模型列表看不到的排查。
 - 2026-12-09 · [LangChain.js ChatAnthropic 怎么接入 Claude 中转 API：anthropicApiUrl、ANTHROPIC_API_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/langchainjs-chatanthropic-relay-api-baseurl-setup/)：LangChain.js 的 ChatAnthropic 接入 Claude 中转 API：anthropicApiUrl、clientOptions.baseURL、ANTHROPIC_API_URL 与 ANTHROPIC_BASE_URL 的取值顺序，Base URL 不带 /v1，Key 与模型设置、验证方法和 401、404 等报错对照。
 - 2026-12-08 · [LangChain.js 怎么接入 OpenAI 兼容中转 API：ChatOpenAI 的 configuration.baseURL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/langchainjs-chatopenai-relay-api-baseurl-setup/)：LangChain.js 用 @langchain/openai 的 ChatOpenAI 接 OpenAI 兼容中转：configuration.baseURL 填带 /v1 的地址、OPENAI_API_KEY 放中转 Key、model 填在售模型 ID；附 /v1/models 验证、streamUsage、useResponsesApi 注意事项和 401、404 排查表。
 - 2026-12-06 · [Qwen4 工具调用不生效：如何用 vLLM 部署 Qwen4-35B-A3B 的 OpenAI 兼容 API 并设置 `reasoning_effort`？](https://a37836323.github.io/openlux-api-guides/news/qwen4-vllm-tool-calling-reasoning/)：使用官方 Qwen4 vLLM 镜像部署模型，配置工具调用，并通过请求参数调整推理强度。
