@@ -106,11 +106,11 @@ def handle_server_tool_conversation(client, user_query, tools, max_requests=5):
 
 ## 同专题文章
 
+- [Claude API 用电脑使用工具报 400「does not support tool types: computer_20251124」怎么办：换成 computer_toolset_20260801，按模型选工具版本](https://a37836323.github.io/openlux-api-guides/news/claude-api-400-computer-use-tool-type-not-supported-fix/)
 - [Anthropic Java SDK 怎么接入 Claude 中转 API：baseUrl、ANTHROPIC_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/anthropic-java-sdk-relay-api-base-url-setup/)
 - [Claude Admin API 密钥如何访问多个组织？创建入口和现有密钥处理方式](https://a37836323.github.io/openlux-api-guides/news/claude-admin-api-key-cross-organization/)
 - [Anthropic TypeScript SDK 怎么接入 Claude 中转 API：baseURL、ANTHROPIC_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/anthropic-typescript-sdk-relay-api-base-url-setup/)
 - [Terraform 管理 Claude Platform 时找不到资源怎么办？工作区、服务账号和 Managed Agents 支持范围说明](https://a37836323.github.io/openlux-api-guides/news/claude-terraform-provider-beta-setup/)
 - [Claude API 返回的 thinking 是空字符串、看不到思考过程怎么办：display 默认 omitted，改 summarized 或 updates](https://a37836323.github.io/openlux-api-guides/news/claude-api-thinking-empty-display-omitted-fix/)
-- [Claude API 报 403「The account linked to this API key does not have permission for this endpoint」怎么办：工作区角色、Key 归属与 402 billing_error 逐项排查](https://a37836323.github.io/openlux-api-guides/news/claude-api-403-permission-error-402-billing-error-fix/)
 
 [查看「Claude API 报错与迁移」全部文章](https://a37836323.github.io/openlux-api-guides/topics/claude-api/) · [全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
