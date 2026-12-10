@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://a37836323.github.io/openlux-api-guides/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://a37836323.github.io/openlux-api-guides/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/quickstart/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/organization-disabled/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/rate-limit-stream-retry/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/model-cost-per-success/</loc><lastmod>2026-08-24</lastmod></url>
-  <url><loc>https://a37836323.github.io/openlux-api-guides/news/qwen-code-relay-api-model-providers-setup/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://a37836323.github.io/openlux-api-guides/news/claude-code-400-tool-input-schema-invalid-mcp-fix/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/claude-admin-api-key-cross-organization/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://a37836323.github.io/openlux-api-guides/news/qwen-code-relay-api-model-providers-setup/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/claude-api-pause-turn-server-tools-continue-fix/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/langchainjs-chatanthropic-relay-api-baseurl-setup/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/claude-code-prompt-is-too-long-context-limit-fix/</loc><lastmod>2026-12-08</lastmod></url>
@@ -212,7 +213,7 @@
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/openai-api-zero-data-retention-eligibility-and-boundaries/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/anthropic-python-sdk-v1-migration/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/gpt-5-6-sol-api-credit-pricing-cut/</loc><lastmod>2026-08-24</lastmod></url>
-  <url><loc>https://a37836323.github.io/openlux-api-guides/topics/claude-code/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://a37836323.github.io/openlux-api-guides/topics/claude-code/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/topics/clients/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/topics/claude-api/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/topics/openai-api/</loc><lastmod>2026-12-07</lastmod></url>
