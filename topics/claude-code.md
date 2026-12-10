@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude Code 接入与报错 | OpenLux API 实战指南"
-description: "Claude Code 接入与报错：共 7 篇，按发布时间从新到旧排列。"
+description: "Claude Code 接入与报错：共 8 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-code/
 ---
 
 # Claude Code 接入与报错
 
-共 7 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 8 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-10 · [Claude Code 报 400「tools.N.custom.input_schema: JSON schema is invalid」怎么办：找出出问题的 MCP 工具，修 input_schema 或先停用服务器](https://a37836323.github.io/openlux-api-guides/news/claude-code-400-tool-input-schema-invalid-mcp-fix/)：Claude Code 报 400「tools.N.custom.input_schema: JSON schema is invalid」或「Property keys should match pattern」时，按官方错误参考升级到 v2.1.300+、用调试日志或逐个停用找出出问题的 MCP 服务器，并按 draft 2020-12 和参数名规则修 input_schema。
 - 2026-12-08 · [Claude Code 报「Prompt is too long」「Context limit reached」怎么办：/context 查占用、/compact 压缩与中转模型的上下文窗口设置](https://a37836323.github.io/openlux-api-guides/news/claude-code-prompt-is-too-long-context-limit-fix/)：Claude Code 报 Prompt is too long、Context limit reached、Autocompact is thrashing 时，按官方错误参考用 /context 查占用、/compact 或 /clear 处理，并在中转下用 CLAUDE_CODE_AUTO_COMPACT_WINDOW、modelOverrides 设对上下文窗口。
 - 2026-11-08 · [Claude Code 走中转报 429、Repeated 529 Overloaded 或一直 Retrying 怎么办：限流、过载与重试变量逐项排查](https://a37836323.github.io/openlux-api-guides/news/claude-code-relay-429-529-overloaded-retry-fix/)：Claude Code 走中转时一直 Retrying、报 Request rejected (429) 或 Repeated 529 Overloaded errors 怎么办。按 Claude Code 官方错误页和 Claude API 错误页，说明 429 与 529 的区别、用 /status 和 /v1/models 确认凭据、降低并发、/model 换模型，以及 CLAUDE_CODE_MAX_RETRIES、RETRY_WATCHDOG、529 退避变量怎么设。
 - 2026-11-05 · [Claude Code 走中转报 401、Invalid API key 或一直让你 /login 怎么办：AUTH_TOKEN 与 API_KEY 怎么选、凭据优先级与 /status 排查](https://a37836323.github.io/openlux-api-guides/news/claude-code-relay-401-invalid-api-key-fix/)：Claude Code 用 ANTHROPIC_BASE_URL 走中转时报 401、Invalid API key · Fix external API key、Invalid auth token 或一直提示 Not logged in · Please run /login 的排查：先用 curl 测令牌，再按官方说明选 ANTHROPIC_AUTH_TOKEN 或 ANTHROPIC_API_KEY、查凭据优先级与残留变量、用 /status 确认，VS Code 扩展与 apiKeyHelper 的特殊情况。
