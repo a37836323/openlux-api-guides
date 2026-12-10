@@ -65,7 +65,7 @@ permalink: /
 
 ## 按专题浏览
 
-- [Claude Code 接入与报错](https://a37836323.github.io/openlux-api-guides/topics/claude-code/)（7 篇）
+- [Claude Code 接入与报错](https://a37836323.github.io/openlux-api-guides/topics/claude-code/)（8 篇）
 - [客户端接入：Cline、Codex CLI、Cherry Studio、n8n 等](https://a37836323.github.io/openlux-api-guides/topics/clients/)（34 篇）
 - [Claude API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/claude-api/)（42 篇）
 - [OpenAI API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/openai-api/)（53 篇）
@@ -82,8 +82,9 @@ permalink: /
 
 ## 最新 API 与模型动态
 
-- 2026-12-10 · [Qwen Code 怎么接入 OpenAI 兼容中转 API：settings.json 的 modelProviders、baseUrl、envKey 与模型设置，报 401、404 怎么办](./news/qwen-code-relay-api-model-providers-setup/)
+- 2026-12-10 · [Claude Code 报 400「tools.N.custom.input_schema: JSON schema is invalid」怎么办：找出出问题的 MCP 工具，修 input_schema 或先停用服务器](./news/claude-code-400-tool-input-schema-invalid-mcp-fix/)
 - 2026-12-10 · [Claude Admin API 密钥如何访问多个组织？创建入口和现有密钥处理方式](./news/claude-admin-api-key-cross-organization/)
+- 2026-12-10 · [Qwen Code 怎么接入 OpenAI 兼容中转 API：settings.json 的 modelProviders、baseUrl、envKey 与模型设置，报 401、404 怎么办](./news/qwen-code-relay-api-model-providers-setup/)
 - 2026-12-09 · [Claude API 用 web_search、代码执行时回答没写完、stop_reason 是 pause_turn 怎么办：把 content 原样回传续上，tools、container 不能变](./news/claude-api-pause-turn-server-tools-continue-fix/)
 - 2026-12-09 · [LangChain.js ChatAnthropic 怎么接入 Claude 中转 API：anthropicApiUrl、ANTHROPIC_API_URL、Key 与模型设置，报 401、404 怎么办](./news/langchainjs-chatanthropic-relay-api-baseurl-setup/)
 - 2026-12-08 · [Claude Code 报「Prompt is too long」「Context limit reached」怎么办：/context 查占用、/compact 压缩与中转模型的上下文窗口设置](./news/claude-code-prompt-is-too-long-context-limit-fix/)
