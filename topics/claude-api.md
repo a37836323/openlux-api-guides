@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude API 报错与迁移 | OpenLux API 实战指南"
-description: "Claude API 报错与迁移：共 43 篇，按发布时间从新到旧排列。"
+description: "Claude API 报错与迁移：共 44 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-api/
 ---
 
 # Claude API 报错与迁移
 
-共 43 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 44 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-11 · [Claude API 用电脑使用工具报 400「does not support tool types: computer_20251124」怎么办：换成 computer_toolset_20260801，按模型选工具版本](https://a37836323.github.io/openlux-api-guides/news/claude-api-400-computer-use-tool-type-not-supported-fix/)：Claude API 换到 Opus 5.5、Sonnet 5.5、Haiku 5.5 等模型后电脑使用工具报 400「does not support tool types: computer_20251124」时，按官方文档改用 computer_toolset_20260801：去掉 beta 头、删旧字段、调整代理循环和 tool_result，并附模型与工具版本对照表和验证方法。
 - 2026-12-11 · [Anthropic Java SDK 怎么接入 Claude 中转 API：baseUrl、ANTHROPIC_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/anthropic-java-sdk-relay-api-base-url-setup/)：用 Anthropic 官方 Java SDK 调 Claude 中转 API：baseUrl、ANTHROPIC_BASE_URL 只填到域名不带 /v1，Key 用 ANTHROPIC_API_KEY 或 ANTHROPIC_AUTH_TOKEN，系统属性优先于环境变量；附模型写法、验证步骤和 401、404 等异常对照。
 - 2026-12-10 · [Claude Admin API 密钥如何访问多个组织？创建入口和现有密钥处理方式](https://a37836323.github.io/openlux-api-guides/news/claude-admin-api-key-cross-organization/)：确认跨组织密钥的创建条件和入口，并区分新旧密钥的访问范围。
 - 2026-12-09 · [Claude API 用 web_search、代码执行时回答没写完、stop_reason 是 pause_turn 怎么办：把 content 原样回传续上，tools、container 不能变](https://a37836323.github.io/openlux-api-guides/news/claude-api-pause-turn-server-tools-continue-fix/)：Claude API 用 web search、web fetch、代码执行等服务端工具时返回 stop_reason: pause_turn、回答没写完的处理：服务端循环默认 10 次迭代上限，按官方写法把 content 原样回传、tools 不变、不加 user 消息、带回 container ID，并列出丢 encrypted_content、漏掉暂停响应导致 400 等 6 个常见错误写法与验证方法。
