@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude API 报错与迁移 | OpenLux API 实战指南"
-description: "Claude API 报错与迁移：共 46 篇，按发布时间从新到旧排列。"
+description: "Claude API 报错与迁移：共 47 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-api/
 ---
 
 # Claude API 报错与迁移
 
-共 46 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 47 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-13 · [Claude Compliance API 删除项目会连带删 remote sessions 吗？自动化删除前怎么避免聊天数据丢失](https://a37836323.github.io/openlux-api-guides/news/claude-compliance-api-delete-project-remote-sessions/)：12 月 11 日起，Compliance API 可删除新版项目及文件；删项目会同时删除 remote sessions，需先导出保留数据。
 - 2026-12-12 · [Anthropic Go SDK 怎么接入 Claude 中转 API：option.WithBaseURL、ANTHROPIC_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/anthropic-go-sdk-relay-api-base-url-setup/)：用 Anthropic 官方 Go SDK（anthropic-sdk-go/v2）调 Claude 中转 API：option.WithBaseURL 或 ANTHROPIC_BASE_URL 只填到域名不带 /v1，Key 用 WithAPIKey 或 ANTHROPIC_API_KEY；附凭据优先级（ant 登录凭据会顶上）、模型写法、验证步骤和 401、404 等报错对照。
 - 2026-12-12 · [Claude Message Batch 为什么产生大量 `anthropic.messages.create` spans，怎么针对单个 batch 关闭？](https://a37836323.github.io/openlux-api-guides/news/claude-message-batch-opentelemetry-traceparent-disable-spans/)：Claude 批处理会为每个请求生成 OpenTelemetry span；Full content 还可能带上 prompt 和回复，可用 traceparent 关闭采样。
 - 2026-12-11 · [Claude API 用电脑使用工具报 400「does not support tool types: computer_20251124」怎么办：换成 computer_toolset_20260801，按模型选工具版本](https://a37836323.github.io/openlux-api-guides/news/claude-api-400-computer-use-tool-type-not-supported-fix/)：Claude API 换到 Opus 5.5、Sonnet 5.5、Haiku 5.5 等模型后电脑使用工具报 400「does not support tool types: computer_20251124」时，按官方文档改用 computer_toolset_20260801：去掉 beta 头、删旧字段、调整代理循环和 tool_result，并附模型与工具版本对照表和验证方法。
