@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Gemini API 报错与迁移 | OpenLux API 实战指南"
-description: "Gemini API 报错与迁移：共 26 篇，按发布时间从新到旧排列。"
+description: "Gemini API 报错与迁移：共 27 篇，按发布时间从新到旧排列。"
 permalink: /topics/gemini-api/
 ---
 
 # Gemini API 报错与迁移
 
-共 26 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 27 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-12 · [Gemini Live API WebSocket 断开、报 1008 / 1011 怎么办：120 秒无消息超时、GoAway、会话时长上限与会话恢复](https://a37836323.github.io/openlux-api-guides/news/gemini-live-api-websocket-1008-1011-disconnect-fix/)：Gemini Live API 的 WebSocket 被关闭、报 1008 或 1011 时，按 Google 官方错误码页和会话管理文档区分 120 秒无消息超时、GoAway 截止、15 分钟/2 分钟会话上限与约 10 分钟连接上限、临时令牌过期和恢复句柄冲突，给出静音保活、上下文压缩和会话恢复的改法与验证步骤。
 - 2026-12-08 · [Gemini API 如何在不中断提示缓存的情况下更新系统指令和工具？](https://a37836323.github.io/openlux-api-guides/news/gemini-api-mid-conversation-system-input-tools/)：Gemini API Interactions API 预览支持用 system_input 在会话中追加指令，并通过 added_tools 和 removed_tools 动态调整函数工具。
 - 2026-12-05 · [Gemini API 回答被截断、text 为空、finishReason 是 MAX_TOKENS 怎么办：思考 token 也算进输出上限，调高上限或降低 thinking_level](https://a37836323.github.io/openlux-api-guides/news/gemini-api-max-tokens-truncated-empty-response-fix/)：Gemini API 回答被截断或 text 为空、finishReason 为 MAX_TOKENS 时，按官方文档确认思考 token 是否占满 maxOutputTokens，再调高上限或降低 thinking_level。
 - 2026-11-26 · [Gemini API 用工具检索报 400「tool_search tool must be specified when using defer_loading」怎么办：defer_loading、tool_search 与无状态回传逐项排查](https://a37836323.github.io/openlux-api-guides/news/gemini-api-400-tool-search-defer-loading-fix/)：Gemini API 用工具检索（defer_loading、tool_search）报 400 怎么办：按官方 Tool retrieval 文档与排错指南对照 tool_search tool must be specified、Server side tool call context must be circulated、missing thought_signature、deferred loading is not supported 四种报错，每轮带完整 tools、store=false 原样回传检索步骤与 signature，并说明只支持 Interactions API 与支持的模型。
