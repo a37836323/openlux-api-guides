@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "OpenAI API 报错与迁移 | OpenLux API 实战指南"
-description: "OpenAI API 报错与迁移：共 53 篇，按发布时间从新到旧排列。"
+description: "OpenAI API 报错与迁移：共 54 篇，按发布时间从新到旧排列。"
 permalink: /topics/openai-api/
 ---
 
 # OpenAI API 报错与迁移
 
-共 53 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 54 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-13 · [OpenAI Go SDK 怎么接入 OpenAI 兼容中转 API：option.WithBaseURL、OPENAI_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/openai-go-sdk-relay-api-base-url-setup/)：用官方 OpenAI Go SDK（openai-go v4）接 OpenAI 兼容中转 API：option.WithBaseURL 或 OPENAI_BASE_URL 要带 /v1、Key 设置、Models.List 验证、Chat Completions 与 Responses 最小请求，以及 401、404、HTTP 被拒、超时重试的排查。
 - 2026-12-07 · [OpenAI API 流式输出 usage 是 null、拿不到 token 用量怎么办：Chat Completions 加 stream_options.include_usage，Responses 看 response.completed](https://a37836323.github.io/openlux-api-guides/news/openai-api-stream-usage-null-include-usage-fix/)：OpenAI API 开了 stream 以后 usage 为 null、拿不到 token 用量：Chat Completions 要加 stream_options.include_usage，用量在 [DONE] 前 choices 为空的最后一块；Responses 看 response.completed 的 response.usage。附 IndexError、提前 break、流中断和中转地址的排查方法。
 - 2026-12-06 · [OpenAI Node.js / TypeScript SDK 怎么接入 OpenAI 兼容中转 API：baseURL、OPENAI_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/openai-node-sdk-relay-api-base-url-setup/)：用官方 openai npm 包（Node.js / TypeScript）接 OpenAI 兼容中转 API：baseURL 与 OPENAI_BASE_URL 怎么填、Key 与模型怎么选、用 models.list 验证，以及 401 Invalid token、404 Invalid URL、Missing credentials 等报错排查。
 - 2026-12-05 · [OpenAI Python SDK 怎么接入 OpenAI 兼容中转 API：base_url、OPENAI_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/openai-python-sdk-relay-api-base-url-setup/)：用 OpenAI 官方 Python SDK 接入 OpenAI 兼容中转 API：base_url 或 OPENAI_BASE_URL 写到 /v1、换成中转 Key、用 client.models.list() 验证，按模型支持接口选 Chat Completions 或 Responses，401、404、429、连接超时逐项排查。
