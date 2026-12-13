@@ -68,7 +68,7 @@ permalink: /
 - [Claude Code 接入与报错](https://a37836323.github.io/openlux-api-guides/topics/claude-code/)（8 篇）
 - [客户端接入：Cline、Codex CLI、Cherry Studio、n8n 等](https://a37836323.github.io/openlux-api-guides/topics/clients/)（34 篇）
 - [Claude API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/claude-api/)（47 篇）
-- [OpenAI API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/openai-api/)（54 篇）
+- [OpenAI API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/openai-api/)（55 篇）
 - [Gemini API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/gemini-api/)（28 篇）
 - [其他模型与通用实践](https://a37836323.github.io/openlux-api-guides/topics/general/)（45 篇）
 - [全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
@@ -82,6 +82,7 @@ permalink: /
 
 ## 最新 API 与模型动态
 
+- 2026-12-14 · [OpenAI Java SDK 怎么接入 OpenAI 兼容中转 API：baseUrl、OPENAI_BASE_URL、Key 与模型设置，报 401、404 怎么办](./news/openai-java-sdk-relay-api-base-url-setup/)
 - 2026-12-13 · [Gemini API 上传视频、PDF 后引用失败或读不到文件怎么办：PROCESSING 没变 ACTIVE、FAILED、48 小时自动删除与 2 GB 上限](./news/gemini-api-files-processing-active-48h-fix/)
 - 2026-12-13 · [OpenAI Go SDK 怎么接入 OpenAI 兼容中转 API：option.WithBaseURL、OPENAI_BASE_URL、Key 与模型设置，报 401、404 怎么办](./news/openai-go-sdk-relay-api-base-url-setup/)
 - 2026-12-13 · [Claude Compliance API 删除项目会连带删 remote sessions 吗？自动化删除前怎么避免聊天数据丢失](./news/claude-compliance-api-delete-project-remote-sessions/)
