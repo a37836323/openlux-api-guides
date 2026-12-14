@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "OpenAI API 报错与迁移 | OpenLux API 实战指南"
-description: "OpenAI API 报错与迁移：共 55 篇，按发布时间从新到旧排列。"
+description: "OpenAI API 报错与迁移：共 56 篇，按发布时间从新到旧排列。"
 permalink: /topics/openai-api/
 ---
 
 # OpenAI API 报错与迁移
 
-共 55 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 56 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-15 · [OpenAI API 报 403 misalignment_policy_violation 怎么办：Agent 对话被安全监控停止，不要自动重试，先核对已执行的操作](https://a37836323.github.io/openlux-api-guides/news/openai-api-403-misalignment-policy-violation-fix/)：OpenAI API 返回 403、错误码 misalignment_policy_violation 的处理：这是错位监控停止了 Agent 对话，不是 Key 或权限问题；按官方要求停止后续动作、不要自动重试、保留请求 ID 并人工核对已执行的操作。附 403 分类对照、哪些 Responses 请求会被自动停止、Python 非流式与流式识别写法、safety.alert.created Webhook 告警和验证方法。
 - 2026-12-14 · [OpenAI Java SDK 怎么接入 OpenAI 兼容中转 API：baseUrl、OPENAI_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/openai-java-sdk-relay-api-base-url-setup/)：用官方 OpenAI Java SDK（openai-java 5.2.0）接 OpenAI 兼容中转 API：baseUrl、openai.baseUrl 或 OPENAI_BASE_URL 要带 /v1，Key 设置，models().list() 验证，Chat Completions 与 Responses 最小请求，以及 401、404、两个 Key 冲突、超时重试和代理的排查。
 - 2026-12-13 · [OpenAI Go SDK 怎么接入 OpenAI 兼容中转 API：option.WithBaseURL、OPENAI_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/openai-go-sdk-relay-api-base-url-setup/)：用官方 OpenAI Go SDK（openai-go v4）接 OpenAI 兼容中转 API：option.WithBaseURL 或 OPENAI_BASE_URL 要带 /v1、Key 设置、Models.List 验证、Chat Completions 与 Responses 最小请求，以及 401、404、HTTP 被拒、超时重试的排查。
 - 2026-12-07 · [OpenAI API 流式输出 usage 是 null、拿不到 token 用量怎么办：Chat Completions 加 stream_options.include_usage，Responses 看 response.completed](https://a37836323.github.io/openlux-api-guides/news/openai-api-stream-usage-null-include-usage-fix/)：OpenAI API 开了 stream 以后 usage 为 null、拿不到 token 用量：Chat Completions 要加 stream_options.include_usage，用量在 [DONE] 前 choices 为空的最后一块；Responses 看 response.completed 的 response.usage。附 IndexError、提前 break、流中断和中转地址的排查方法。
