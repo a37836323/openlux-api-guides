@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude API 报错与迁移 | OpenLux API 实战指南"
-description: "Claude API 报错与迁移：共 51 篇，按发布时间从新到旧排列。"
+description: "Claude API 报错与迁移：共 52 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-api/
 ---
 
 # Claude API 报错与迁移
 
-共 51 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 52 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-17 · [Claude Opus 5 关掉思考后工具调用变成文字、回答里冒出 thinking 等 XML 标签怎么办：改回自适应思考配低 effort，或加官方给的一句提示词](https://a37836323.github.io/openlux-api-guides/news/claude-opus-5-thinking-disabled-tool-call-as-text-fix/)：Claude Opus 5 设 thinking disabled 后，回答里把工具调用写成文字、工具没执行，或冒出 thinking 等内部 XML 标签：按 Anthropic 官方排错文档，首选改回自适应思考并用 low effort 控成本；必须关思考时加官方给的一句系统提示词、删掉禁止思考的规则。附现象对照、漏出轮次的处理、各模型能否关思考与验证方法。
 - 2026-12-17 · [Anthropic PHP SDK 怎么接入 Claude 中转 API：baseUrl、ANTHROPIC_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/anthropic-php-sdk-relay-api-base-url-setup/)：用官方 Anthropic PHP SDK（Composer 包 anthropic-ai/sdk，1.x 使用 API 版本 2026-10-21）接 Claude 中转 API：baseUrl 或 ANTHROPIC_BASE_URL 不带 /v1，apiKey / authToken 设置，模型 ID 直接写字符串，/v1/models 验证，以及 401、404、凭据优先级、超时重试的排查。
 - 2026-12-16 · [Anthropic Ruby SDK 怎么接入 Claude 中转 API：base_url、ANTHROPIC_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/anthropic-ruby-sdk-relay-api-base-url-setup/)：用官方 Anthropic Ruby SDK（gem anthropic，2.x 使用 API 版本 2026-10-21）接 Claude 中转 API：base_url 或 ANTHROPIC_BASE_URL 不带 /v1，api_key / auth_token 设置，模型 ID 直接写字面值，/v1/models 验证，以及 401、404、凭据优先级、超时重试的排查。
 - 2026-12-15 · [Anthropic C# SDK 怎么接入 Claude 中转 API：BaseUrl、ANTHROPIC_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/anthropic-csharp-sdk-relay-api-base-url-setup/)：用官方 Anthropic C# SDK（NuGet 包 Anthropic，v10 起为官方版）接 Claude 中转 API：BaseUrl 或 ANTHROPIC_BASE_URL 不带 /v1，ApiKey / AuthToken 设置，模型 ID 直接写字符串，/v1/models 验证，以及 401、404、凭据优先级、超时重试的排查。
