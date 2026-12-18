@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude API 报错与迁移 | OpenLux API 实战指南"
-description: "Claude API 报错与迁移：共 53 篇，按发布时间从新到旧排列。"
+description: "Claude API 报错与迁移：共 54 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-api/
 ---
 
 # Claude API 报错与迁移
 
-共 53 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 54 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-18 · [Claude API 加了 cache_control 就报 400 怎么办：断点超过 4 个、自动缓存和显式断点冲突、TTL 不一致的改法](https://a37836323.github.io/openlux-api-guides/news/claude-api-cache-control-400-breakpoints-ttl-fix/)：Claude Messages API 加 cache_control 后报 400：断点超过 4 个（自动缓存占 1 个）、末块 TTL 与顶层不一致、Bedrock 不支持顶层 cache_control、1h 必须排在 5m 前，按官方提示缓存文档逐项改，并用 usage 字段验证。
 - 2026-12-18 · [Claude 成本报表如何按 chat 和 session 标签拆分？](https://a37836323.github.io/openlux-api-guides/news/claude-usage-cost-report-chat-session-tags/)：Claude Usage and Cost Analytics API 已支持按标签拆分用量与成本，覆盖项目内外的 chats 和 sessions；该功能目前处于 beta，仅面向符合条件的 Claude Enterprise 组织。
 - 2026-12-17 · [Claude Opus 5 关掉思考后工具调用变成文字、回答里冒出 thinking 等 XML 标签怎么办：改回自适应思考配低 effort，或加官方给的一句提示词](https://a37836323.github.io/openlux-api-guides/news/claude-opus-5-thinking-disabled-tool-call-as-text-fix/)：Claude Opus 5 设 thinking disabled 后，回答里把工具调用写成文字、工具没执行，或冒出 thinking 等内部 XML 标签：按 Anthropic 官方排错文档，首选改回自适应思考并用 low effort 控成本；必须关思考时加官方给的一句系统提示词、删掉禁止思考的规则。附现象对照、漏出轮次的处理、各模型能否关思考与验证方法。
 - 2026-12-17 · [Anthropic PHP SDK 怎么接入 Claude 中转 API：baseUrl、ANTHROPIC_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/anthropic-php-sdk-relay-api-base-url-setup/)：用官方 Anthropic PHP SDK（Composer 包 anthropic-ai/sdk，1.x 使用 API 版本 2026-10-21）接 Claude 中转 API：baseUrl 或 ANTHROPIC_BASE_URL 不带 /v1，apiKey / authToken 设置，模型 ID 直接写字符串，/v1/models 验证，以及 401、404、凭据优先级、超时重试的排查。
