@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://a37836323.github.io/openlux-api-guides/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://a37836323.github.io/openlux-api-guides/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/quickstart/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/organization-disabled/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/rate-limit-stream-retry/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/model-cost-per-success/</loc><lastmod>2026-08-24</lastmod></url>
-  <url><loc>https://a37836323.github.io/openlux-api-guides/news/openai-ruby-sdk-relay-api-base-url-setup/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://a37836323.github.io/openlux-api-guides/news/claude-api-cache-control-400-breakpoints-ttl-fix/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/claude-usage-cost-report-chat-session-tags/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://a37836323.github.io/openlux-api-guides/news/openai-ruby-sdk-relay-api-base-url-setup/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/claude-opus-5-thinking-disabled-tool-call-as-text-fix/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/anthropic-php-sdk-relay-api-base-url-setup/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/gpt-6-2-astra-sol-migration-tools-responses-fix/</loc><lastmod>2026-12-16</lastmod></url>
