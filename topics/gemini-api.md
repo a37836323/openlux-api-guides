@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Gemini API 报错与迁移 | OpenLux API 实战指南"
-description: "Gemini API 报错与迁移：共 28 篇，按发布时间从新到旧排列。"
+description: "Gemini API 报错与迁移：共 29 篇，按发布时间从新到旧排列。"
 permalink: /topics/gemini-api/
 ---
 
 # Gemini API 报错与迁移
 
-共 28 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 29 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-19 · [Gemini API 缓存不命中、cachedContentTokenCount 一直是 0 怎么办：4096 token 下限、thinking_level 与工具顺序、Gemini 4 不能用显式缓存](https://a37836323.github.io/openlux-api-guides/news/gemini-api-implicit-cache-miss-cached-tokens-zero-fix/)：Gemini API 缓存一直不命中、cachedContentTokenCount 或 total_cached_tokens 为 0：按官方上下文缓存文档查 4096 token 下限、thinking_level 与结构化输出、工具和系统提示变动、续聊参数和 2050 token 尾窗，Gemini 4 只支持隐式缓存，附 2027-01-12 缓存写入计费变化与 cache_control 关闭写入。
 - 2026-12-13 · [Gemini API 上传视频、PDF 后引用失败或读不到文件怎么办：PROCESSING 没变 ACTIVE、FAILED、48 小时自动删除与 2 GB 上限](https://a37836323.github.io/openlux-api-guides/news/gemini-api-files-processing-active-48h-fix/)：Gemini API 用 Files API 上传视频、音频、PDF 后引用失败或模型读不到文件：按官方文档排查文件还在 PROCESSING 没变 ACTIVE、处理失败 FAILED、上传超过 48 小时被自动删除、单文件 2 GB 与项目 20 GB 上限，以及内联数据、GCS 注册、外部 URL 三种替代方式的上限。
 - 2026-12-12 · [Gemini Live API WebSocket 断开、报 1008 / 1011 怎么办：120 秒无消息超时、GoAway、会话时长上限与会话恢复](https://a37836323.github.io/openlux-api-guides/news/gemini-live-api-websocket-1008-1011-disconnect-fix/)：Gemini Live API 的 WebSocket 被关闭、报 1008 或 1011 时，按 Google 官方错误码页和会话管理文档区分 120 秒无消息超时、GoAway 截止、15 分钟/2 分钟会话上限与约 10 分钟连接上限、临时令牌过期和恢复句柄冲突，给出静音保活、上下文压缩和会话恢复的改法与验证步骤。
 - 2026-12-08 · [Gemini API 如何在不中断提示缓存的情况下更新系统指令和工具？](https://a37836323.github.io/openlux-api-guides/news/gemini-api-mid-conversation-system-input-tools/)：Gemini API Interactions API 预览支持用 system_input 在会话中追加指令，并通过 added_tools 和 removed_tools 动态调整函数工具。
