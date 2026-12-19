@@ -121,11 +121,11 @@ When you use a tool, you may say a brief sentence first. If no tool can express 
 
 ## 同专题文章
 
+- [Claude Plugins API：Git 同步出新版本后，为什么成员仍在用旧版？](https://a37836323.github.io/openlux-api-guides/news/claude-plugins-api-git-sync-served-version/)
 - [Claude API 加了 cache_control 就报 400 怎么办：断点超过 4 个、自动缓存和显式断点冲突、TTL 不一致的改法](https://a37836323.github.io/openlux-api-guides/news/claude-api-cache-control-400-breakpoints-ttl-fix/)
 - [Claude 成本报表如何按 chat 和 session 标签拆分？](https://a37836323.github.io/openlux-api-guides/news/claude-usage-cost-report-chat-session-tags/)
 - [Anthropic PHP SDK 怎么接入 Claude 中转 API：baseUrl、ANTHROPIC_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/anthropic-php-sdk-relay-api-base-url-setup/)
 - [Anthropic Ruby SDK 怎么接入 Claude 中转 API：base_url、ANTHROPIC_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/anthropic-ruby-sdk-relay-api-base-url-setup/)
 - [Anthropic C# SDK 怎么接入 Claude 中转 API：BaseUrl、ANTHROPIC_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/anthropic-csharp-sdk-relay-api-base-url-setup/)
-- [Claude API 返回 stop_reason: refusal、content 为空或只出一半怎么办：看 stop_details.category，换模型重试或改提示词](https://a37836323.github.io/openlux-api-guides/news/claude-api-stop-reason-refusal-fallback-fix/)
 
 [查看「Claude API 报错与迁移」全部文章](https://a37836323.github.io/openlux-api-guides/topics/claude-api/) · [全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
