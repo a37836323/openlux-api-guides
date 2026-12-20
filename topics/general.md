@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "其他模型与通用实践 | OpenLux API 实战指南"
-description: "其他模型与通用实践：共 46 篇，按发布时间从新到旧排列。"
+description: "其他模型与通用实践：共 47 篇，按发布时间从新到旧排列。"
 permalink: /topics/general/
 ---
 
 # 其他模型与通用实践
 
-共 46 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 47 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-20 · [GitHub Copilot SDK 怎么接入 OpenAI 兼容 / Claude 中转 API：BYOK 的 provider、baseUrl、wireApi、Key 与模型设置，报 401、Model not specified 怎么办](https://a37836323.github.io/openlux-api-guides/news/github-copilot-sdk-byok-relay-api-provider-setup/)：GitHub Copilot SDK 用 BYOK 接 OpenAI 兼容或 Claude 中转 API：createSession 的 provider 里 type、baseUrl（带不带 /v1）、wireApi、apiKey 怎么填，model 必填，TypeScript 与 Python 最小示例，curl 验证，以及 401、404、Model not specified、找不到 CLI 的排查。
 - 2026-12-19 · [GitHub Desktop 的 Copilot 怎么接入 OpenAI 兼容 / Claude 中转 API：Base URL、API Format、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/github-desktop-copilot-relay-api-provider-setup/)：GitHub Desktop 的 Copilot（提交信息生成、冲突解决）接 OpenAI 兼容或 Claude 中转 API：Copilot → Providers → Add Provider，Base URL 带不带 /v1、API Format 选 Chat completions 还是 Responses、API key 与 Model Identifier 怎么填，curl 验证，以及 401、404、模型不存在、HTTPS 限制和超时的排查。
 - 2026-12-10 · [Qwen Code 怎么接入 OpenAI 兼容中转 API：settings.json 的 modelProviders、baseUrl、envKey 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/qwen-code-relay-api-model-providers-setup/)：Qwen Code 接 OpenAI 兼容中转 API：在 ~/.qwen/settings.json 的 modelProviders.openai 里配置 baseUrl、envKey 与模型 ID，Key 放 .env，用 /model 切换，附 401、404、模型列表看不到的排查。
 - 2026-12-09 · [LangChain.js ChatAnthropic 怎么接入 Claude 中转 API：anthropicApiUrl、ANTHROPIC_API_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/langchainjs-chatanthropic-relay-api-baseurl-setup/)：LangChain.js 的 ChatAnthropic 接入 Claude 中转 API：anthropicApiUrl、clientOptions.baseURL、ANTHROPIC_API_URL 与 ANTHROPIC_BASE_URL 的取值顺序，Base URL 不带 /v1，Key 与模型设置、验证方法和 401、404 等报错对照。
