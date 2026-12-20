@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude API 报错与迁移 | OpenLux API 实战指南"
-description: "Claude API 报错与迁移：共 56 篇，按发布时间从新到旧排列。"
+description: "Claude API 报错与迁移：共 57 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-api/
 ---
 
 # Claude API 报错与迁移
 
-共 56 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 57 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-21 · [Claude Message Batches 结果里有 errored、expired 或下载不到结果怎么办：异步校验、24 小时过期、29 天保留与 custom_id 对应](https://a37836323.github.io/openlux-api-guides/news/claude-message-batches-errored-expired-results-fix/)：Claude Message Batches API 结果里出现 errored、expired、canceled 或下载不到结果怎么办：按官方文档区分 invalid_request_error 和服务器错误，批处理不支持的参数（stream、speed、fallbacks、max_tokens 0），24 小时过期、29 天保留、工作区隔离、custom_id 对应与补跑代码。
 - 2026-12-20 · [Claude API 发送 PDF 被拒或读不全怎么办：超过 100 / 600 页、加密 PDF、organization_media_urls_disabled 与 docx 不支持](https://a37836323.github.io/openlux-api-guides/news/claude-api-pdf-page-limit-encrypted-url-disabled-fix/)：Claude API 发送 PDF 被拒或读不全时，按官方文档排查：每请求 600 页（上下文窗口小于 1M 时 100 页）、不支持加密 PDF、organization_media_urls_disabled 改用 base64 或 file_id、docx/xlsx 要先转换、密集 PDF 先撑满上下文。
 - 2026-12-20 · [Claude Plugins API：Git 同步出新版本后，为什么成员仍在用旧版？](https://a37836323.github.io/openlux-api-guides/news/claude-plugins-api-git-sync-served-version/)：组织自有插件的 Git 同步更新可等待内容扫描，期间成员继续使用原版本。检查 Plugins API 代码，别再将最新版本直接视为实际提供版本。
 - 2026-12-18 · [Claude API 加了 cache_control 就报 400 怎么办：断点超过 4 个、自动缓存和显式断点冲突、TTL 不一致的改法](https://a37836323.github.io/openlux-api-guides/news/claude-api-cache-control-400-breakpoints-ttl-fix/)：Claude Messages API 加 cache_control 后报 400：断点超过 4 个（自动缓存占 1 个）、末块 TTL 与顶层不一致、Bedrock 不支持顶层 cache_control、1h 必须排在 5m 前，按官方提示缓存文档逐项改，并用 usage 字段验证。
