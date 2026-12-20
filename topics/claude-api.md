@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude API 报错与迁移 | OpenLux API 实战指南"
-description: "Claude API 报错与迁移：共 55 篇，按发布时间从新到旧排列。"
+description: "Claude API 报错与迁移：共 56 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-api/
 ---
 
 # Claude API 报错与迁移
 
-共 55 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 56 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-20 · [Claude API 发送 PDF 被拒或读不全怎么办：超过 100 / 600 页、加密 PDF、organization_media_urls_disabled 与 docx 不支持](https://a37836323.github.io/openlux-api-guides/news/claude-api-pdf-page-limit-encrypted-url-disabled-fix/)：Claude API 发送 PDF 被拒或读不全时，按官方文档排查：每请求 600 页（上下文窗口小于 1M 时 100 页）、不支持加密 PDF、organization_media_urls_disabled 改用 base64 或 file_id、docx/xlsx 要先转换、密集 PDF 先撑满上下文。
 - 2026-12-20 · [Claude Plugins API：Git 同步出新版本后，为什么成员仍在用旧版？](https://a37836323.github.io/openlux-api-guides/news/claude-plugins-api-git-sync-served-version/)：组织自有插件的 Git 同步更新可等待内容扫描，期间成员继续使用原版本。检查 Plugins API 代码，别再将最新版本直接视为实际提供版本。
 - 2026-12-18 · [Claude API 加了 cache_control 就报 400 怎么办：断点超过 4 个、自动缓存和显式断点冲突、TTL 不一致的改法](https://a37836323.github.io/openlux-api-guides/news/claude-api-cache-control-400-breakpoints-ttl-fix/)：Claude Messages API 加 cache_control 后报 400：断点超过 4 个（自动缓存占 1 个）、末块 TTL 与顶层不一致、Bedrock 不支持顶层 cache_control、1h 必须排在 5m 前，按官方提示缓存文档逐项改，并用 usage 字段验证。
 - 2026-12-18 · [Claude 成本报表如何按 chat 和 session 标签拆分？](https://a37836323.github.io/openlux-api-guides/news/claude-usage-cost-report-chat-session-tags/)：Claude Usage and Cost Analytics API 已支持按标签拆分用量与成本，覆盖项目内外的 chats 和 sessions；该功能目前处于 beta，仅面向符合条件的 Claude Enterprise 组织。
