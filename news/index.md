@@ -20,6 +20,7 @@ permalink: /news/
 
 ## [客户端接入：Cline、Codex CLI、Cherry Studio、n8n 等](https://a37836323.github.io/openlux-api-guides/topics/clients/)
 
+- [n8n 的 Custom Model Endpoint 怎么接入 OpenAI 兼容中转 API：Base URL、Bearer Token 与模型设置，报 404、拉不到模型列表怎么办](https://a37836323.github.io/openlux-api-guides/news/n8n-custom-model-endpoint-relay-api-setup/)
 - [LobeHub 知识库怎么接中转 API 的嵌入模型：DEFAULT_FILES_CONFIG、OPENAI_PROXY_URL 与 text-embedding-3 设置](https://a37836323.github.io/openlux-api-guides/news/lobehub-relay-embedding-knowledge-base-setup/)
 - [Open WebUI 图片生成怎么接中转 API：Images & Videos 添加 OpenAI 兼容连接、URL、Key 与 gpt-image 模型设置](https://a37836323.github.io/openlux-api-guides/news/open-webui-relay-image-generation-gpt-image-setup/)
 - [n8n 知识库（RAG）怎么接中转 API 的嵌入模型：Embeddings OpenAI 节点、Base URL、text-embedding-3 与 Dimensions 设置](https://a37836323.github.io/openlux-api-guides/news/n8n-relay-embeddings-openai-vector-store-setup/)
