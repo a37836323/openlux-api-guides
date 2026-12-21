@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "OpenAI API 报错与迁移 | OpenLux API 实战指南"
-description: "OpenAI API 报错与迁移：共 58 篇，按发布时间从新到旧排列。"
+description: "OpenAI API 报错与迁移：共 59 篇，按发布时间从新到旧排列。"
 permalink: /topics/openai-api/
 ---
 
 # OpenAI API 报错与迁移
 
-共 58 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 59 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-22 · [OpenAI 结构化输出拿不到结果怎么办：parsed 是 None、返回 refusal、报 LengthFinishReasonError 或 JSON 只出一半](https://a37836323.github.io/openlux-api-guides/news/openai-structured-outputs-parsed-none-refusal-fix/)：OpenAI 结构化输出 parsed 或 output_parsed 为 None、返回 refusal、Python 报 LengthFinishReasonError 或 JSON 只有半截时，按拒绝、token 截断、内容过滤、phase 解析规则和 JSON 模式逐项排查的方法，字段与报错原文来自 OpenAI 官方文档。
 - 2026-12-18 · [OpenAI Ruby SDK 怎么接入 OpenAI 兼容中转 API：base_url、OPENAI_BASE_URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/openai-ruby-sdk-relay-api-base-url-setup/)：用官方 OpenAI Ruby SDK（gem openai 1.15.0，Ruby 3.3+）接 OpenAI 兼容中转 API：base_url 或 OPENAI_BASE_URL 要带 /v1，Key 设置，models.list 验证，Responses 与 Chat Completions 最小请求、stream_raw 流式，以及 401、404、Missing credentials、超时重试和代理的排查。
 - 2026-12-16 · [换成 GPT-6.2 Astra / Sol 后调用失败怎么改：工具调用要走 Responses，reasoning_effort 不能填 none，temperature、top_p、logprobs、flex 要去掉](https://a37836323.github.io/openlux-api-guides/news/gpt-6-2-astra-sol-migration-tools-responses-fix/)：换成 gpt-6.2-astra 或 gpt-6.2-sol 后调用失败、工具调不起来：按 OpenAI 官方迁移指南，工具调用改走 Responses API，reasoning_effort 不能填 none，去掉 temperature、top_p、logprobs 和 service_tier flex，附迁移写法和验证步骤。
 - 2026-12-15 · [OpenAI API 报 403 misalignment_policy_violation 怎么办：Agent 对话被安全监控停止，不要自动重试，先核对已执行的操作](https://a37836323.github.io/openlux-api-guides/news/openai-api-403-misalignment-policy-violation-fix/)：OpenAI API 返回 403、错误码 misalignment_policy_violation 的处理：这是错位监控停止了 Agent 对话，不是 Key 或权限问题；按官方要求停止后续动作、不要自动重试、保留请求 ID 并人工核对已执行的操作。附 403 分类对照、哪些 Responses 请求会被自动停止、Python 非流式与流式识别写法、safety.alert.created Webhook 告警和验证方法。
