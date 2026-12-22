@@ -9,6 +9,7 @@ permalink: /news/
 
 ## [Claude Code 接入与报错](https://a37836323.github.io/openlux-api-guides/topics/claude-code/)
 
+- [GitLab CI/CD 里的 Claude Code 怎么接入 Claude 中转 API：ANTHROPIC_BASE_URL、masked 变量与模型设置，报 Not logged in、401 怎么办](https://a37836323.github.io/openlux-api-guides/news/claude-code-gitlab-ci-cd-relay-api-setup/)
 - [Claude Code 报 400「tools.N.custom.input_schema: JSON schema is invalid」怎么办：找出出问题的 MCP 工具，修 input_schema 或先停用服务器](https://a37836323.github.io/openlux-api-guides/news/claude-code-400-tool-input-schema-invalid-mcp-fix/)
 - [Claude Code 报「Prompt is too long」「Context limit reached」怎么办：/context 查占用、/compact 压缩与中转模型的上下文窗口设置](https://a37836323.github.io/openlux-api-guides/news/claude-code-prompt-is-too-long-context-limit-fix/)
 - [Claude Code 走中转报 429、Repeated 529 Overloaded 或一直 Retrying 怎么办：限流、过载与重试变量逐项排查](https://a37836323.github.io/openlux-api-guides/news/claude-code-relay-429-529-overloaded-retry-fix/)
