@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "其他模型与通用实践 | OpenLux API 实战指南"
-description: "其他模型与通用实践：共 49 篇，按发布时间从新到旧排列。"
+description: "其他模型与通用实践：共 50 篇，按发布时间从新到旧排列。"
 permalink: /topics/general/
 ---
 
 # 其他模型与通用实践
 
-共 49 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 50 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-23 · [Chat Completions 报 400「An assistant message with 'tool_calls' must be followed by tool messages」怎么办：漏回结果、中断、裁剪历史逐项排查](https://a37836323.github.io/openlux-api-guides/news/chat-completions-tool-calls-must-be-followed-by-tool-messages-fix/)：Chat Completions 报 400「An assistant message with 'tool_calls' must be followed by tool messages」或「messages with role 'tool' must be a response to a preceeding message」时，按漏回结果、中断、裁剪历史、插入消息四种情况排查，附检查和修复历史的 Python 函数。
 - 2026-12-23 · [Gemini 编码 Agent 总生成过时 API 代码？接入 Docs MCP 和 Agent Skills 的处理方法](https://a37836323.github.io/openlux-api-guides/news/fix-outdated-gemini-api-code-with-docs-mcp/)：官方建议为编码 Agent 接入 Gemini Docs MCP 与 Agent Skills，获取实时 API 文档并减少过时 SDK 用法。
 - 2026-12-21 · [GitHub Copilot 应用怎么接入 OpenAI 兼容 / Claude 中转 API：Model providers、Base URL、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/github-copilot-app-byok-relay-api-provider-setup/)：GitHub Copilot 应用（桌面 app）用 BYOK 接 OpenAI 兼容或 Claude 中转 API：设置 → Model providers → Add provider，Base URL 带不带 /v1、API key 怎么填、模型选择器怎么选，curl 验证，以及 401、404、模型不存在、看不到模型和企业策略的排查。
 - 2026-12-20 · [GitHub Copilot SDK 怎么接入 OpenAI 兼容 / Claude 中转 API：BYOK 的 provider、baseUrl、wireApi、Key 与模型设置，报 401、Model not specified 怎么办](https://a37836323.github.io/openlux-api-guides/news/github-copilot-sdk-byok-relay-api-provider-setup/)：GitHub Copilot SDK 用 BYOK 接 OpenAI 兼容或 Claude 中转 API：createSession 的 provider 里 type、baseUrl（带不带 /v1）、wireApi、apiKey 怎么填，model 必填，TypeScript 与 Python 最小示例，curl 验证，以及 401、404、Model not specified、找不到 CLI 的排查。
