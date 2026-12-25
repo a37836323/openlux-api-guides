@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude Code 接入与报错 | OpenLux API 实战指南"
-description: "Claude Code 接入与报错：共 9 篇，按发布时间从新到旧排列。"
+description: "Claude Code 接入与报错：共 10 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-code/
 ---
 
 # Claude Code 接入与报错
 
-共 9 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 10 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-26 · [Claude Code 团队怎么统一接入 Claude 中转 API：managed-settings.json 下发 Base URL、每人一个 Key，不生效怎么查](https://a37836323.github.io/openlux-api-guides/news/claude-code-team-managed-settings-relay-api-rollout/)：管理员怎么用 managed-settings.json 给团队统一下发 Claude Code 的中转 API 地址：文件位置、apiKeyHelper 每人一个令牌、固定模型与地址、/status 验收，以及不生效和报错的排查。
 - 2026-12-23 · [GitLab CI/CD 里的 Claude Code 怎么接入 Claude 中转 API：ANTHROPIC_BASE_URL、masked 变量与模型设置，报 Not logged in、401 怎么办](https://a37836323.github.io/openlux-api-guides/news/claude-code-gitlab-ci-cd-relay-api-setup/)：在 GitLab CI/CD 流水线里让 Claude Code 走 Claude 中转 API：ANTHROPIC_API_KEY 存成 masked 变量，ANTHROPIC_BASE_URL 不带 /v1，先用 curl 作业验证，再加只读的合并请求审查作业，并排查 Not logged in、401、404 和变量优先级问题。
 - 2026-12-10 · [Claude Code 报 400「tools.N.custom.input_schema: JSON schema is invalid」怎么办：找出出问题的 MCP 工具，修 input_schema 或先停用服务器](https://a37836323.github.io/openlux-api-guides/news/claude-code-400-tool-input-schema-invalid-mcp-fix/)：Claude Code 报 400「tools.N.custom.input_schema: JSON schema is invalid」或「Property keys should match pattern」时，按官方错误参考升级到 v2.1.300+、用调试日志或逐个停用找出出问题的 MCP 服务器，并按 draft 2020-12 和参数名规则修 input_schema。
 - 2026-12-08 · [Claude Code 报「Prompt is too long」「Context limit reached」怎么办：/context 查占用、/compact 压缩与中转模型的上下文窗口设置](https://a37836323.github.io/openlux-api-guides/news/claude-code-prompt-is-too-long-context-limit-fix/)：Claude Code 报 Prompt is too long、Context limit reached、Autocompact is thrashing 时，按官方错误参考用 /context 查占用、/compact 或 /clear 处理，并在中转下用 CLAUDE_CODE_AUTO_COMPACT_WINDOW、modelOverrides 设对上下文窗口。
