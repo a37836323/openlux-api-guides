@@ -65,7 +65,7 @@ permalink: /
 
 ## 按专题浏览
 
-- [Claude Code 接入与报错](https://a37836323.github.io/openlux-api-guides/topics/claude-code/)（9 篇）
+- [Claude Code 接入与报错](https://a37836323.github.io/openlux-api-guides/topics/claude-code/)（10 篇）
 - [客户端接入：Cline、Codex CLI、Cherry Studio、n8n 等](https://a37836323.github.io/openlux-api-guides/topics/clients/)（35 篇）
 - [Claude API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/claude-api/)（58 篇）
 - [OpenAI API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/openai-api/)（60 篇）
@@ -82,6 +82,7 @@ permalink: /
 
 ## 最新 API 与模型动态
 
+- 2026-12-26 · [Claude Code 团队怎么统一接入 Claude 中转 API：managed-settings.json 下发 Base URL、每人一个 Key，不生效怎么查](./news/claude-code-team-managed-settings-relay-api-rollout/)
 - 2026-12-25 · [OpenAI Webhook 验签失败、报 InvalidWebhookSignatureError 怎么办：原始请求体、签名密钥与时间戳逐项排查](./news/openai-webhook-invalid-signature-error-fix/)
 - 2026-12-25 · [LangSmith Playground 怎么接入 OpenAI 兼容 / Claude 中转 API：Base URL、API Key Name 与模型设置，报 401、404 怎么办](./news/langsmith-playground-relay-api-openai-compatible-endpoint-setup/)
 - 2026-12-24 · [Claude API 不调用工具、选错工具或参数类型不对怎么办：工具描述、strict、tool_choice 与并行调用逐项排查](./news/claude-api-tool-not-called-wrong-parameters-fix/)
