@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude API 报错与迁移 | OpenLux API 实战指南"
-description: "Claude API 报错与迁移：共 58 篇，按发布时间从新到旧排列。"
+description: "Claude API 报错与迁移：共 59 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-api/
 ---
 
 # Claude API 报错与迁移
 
-共 58 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 59 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-26 · [Claude Files API 报 400 怎么办：上传的文件不能下载、file_id 和内容块类型不匹配、文件名不合规、生成的文件拿不到](https://a37836323.github.io/openlux-api-guides/news/claude-files-api-400-not-downloadable-invalid-file-type-fix/)：Claude Files API 报 400 的逐项排查：自己上传的文件不能下载、file_id 与 document / image / container_upload 不匹配、文件名含禁用字符、存储额度已满、旧分页参数失效，以及代码执行生成的文件为什么没有返回 file_id。
 - 2026-12-24 · [Claude API 不调用工具、选错工具或参数类型不对怎么办：工具描述、strict、tool_choice 与并行调用逐项排查](https://a37836323.github.io/openlux-api-guides/news/claude-api-tool-not-called-wrong-parameters-fix/)：Claude API 返回 200 却不调用工具、选错工具、参数类型不对或不并行调用时，按 Anthropic 官方排错页逐项排查：改工具描述、加 strict、tool_choice 不支持强制调用的模型、工具结果放进一条消息，附校验参数的 Python 函数。
 - 2026-12-21 · [Claude Message Batches 结果里有 errored、expired 或下载不到结果怎么办：异步校验、24 小时过期、29 天保留与 custom_id 对应](https://a37836323.github.io/openlux-api-guides/news/claude-message-batches-errored-expired-results-fix/)：Claude Message Batches API 结果里出现 errored、expired、canceled 或下载不到结果怎么办：按官方文档区分 invalid_request_error 和服务器错误，批处理不支持的参数（stream、speed、fallbacks、max_tokens 0），24 小时过期、29 天保留、工作区隔离、custom_id 对应与补跑代码。
 - 2026-12-20 · [Claude API 发送 PDF 被拒或读不全怎么办：超过 100 / 600 页、加密 PDF、organization_media_urls_disabled 与 docx 不支持](https://a37836323.github.io/openlux-api-guides/news/claude-api-pdf-page-limit-encrypted-url-disabled-fix/)：Claude API 发送 PDF 被拒或读不全时，按官方文档排查：每请求 600 页（上下文窗口小于 1M 时 100 页）、不支持加密 PDF、organization_media_urls_disabled 改用 base64 或 file_id、docx/xlsx 要先转换、密集 PDF 先撑满上下文。
