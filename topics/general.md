@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "其他模型与通用实践 | OpenLux API 实战指南"
-description: "其他模型与通用实践：共 53 篇，按发布时间从新到旧排列。"
+description: "其他模型与通用实践：共 54 篇，按发布时间从新到旧排列。"
 permalink: /topics/general/
 ---
 
 # 其他模型与通用实践
 
-共 53 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 54 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-29 · [huggingface.js 的 InferenceClient 怎么接入 OpenAI 兼容中转 API：endpointUrl、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/huggingface-js-inferenceclient-relay-api-endpointurl-setup/)：用 huggingface.js（@huggingface/inference 4.14.3）的 InferenceClient 接 OpenAI 兼容中转 API：endpointUrl、令牌、model 怎么填，/v1 拼接规则，503 默认立刻无限重发怎么关，服务端报错原文在哪看，以及 401、404 的排查。
 - 2026-12-27 · [huggingface_hub 的 InferenceClient 怎么接入 OpenAI 兼容中转 API：base_url、api_key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/huggingface-hub-inferenceclient-relay-api-base-url-setup/)：用 huggingface_hub 2.8.0 的 InferenceClient 接 OpenAI 兼容中转 API：base_url、api_key、model 怎么填，/v1 拼接规则，令牌没读到时会发出本机 Hugging Face token，向量和 json_schema 为什么不能照用，以及 401、404、超时的排查。
 - 2026-12-25 · [LangSmith Playground 怎么接入 OpenAI 兼容 / Claude 中转 API：Base URL、API Key Name 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/langsmith-playground-relay-api-openai-compatible-endpoint-setup/)：LangSmith Playground 和评测器接入 OpenAI 兼容或 Claude 中转 API：工作区密钥怎么存、OpenAI Compatible Endpoint 的 Base URL 带不带 /v1、API Key Name 填什么，以及 401、404、temperature 报 400 的排查。
 - 2026-12-24 · [Deep Agents Code（dcode）怎么接入 OpenAI 兼容 / Claude 中转 API：config.toml 的 base_url、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/deepagents-code-dcode-relay-api-config-toml-setup/)：LangChain 终端编码 Agent Deep Agents Code（dcode）接入 OpenAI 兼容或 Claude 中转 API：config.toml 里 base_url 带不带 /v1、api_key_env 怎么填、use_responses_api 何时关闭，以及 401、404、看不到模型的排查。
