@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude API 报错与迁移 | OpenLux API 实战指南"
-description: "Claude API 报错与迁移：共 61 篇，按发布时间从新到旧排列。"
+description: "Claude API 报错与迁移：共 62 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-api/
 ---
 
 # Claude API 报错与迁移
 
-共 61 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 62 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-29 · [Claude Analytics API 的 model 变成 null 后，成本报表集成要怎么修？](https://a37836323.github.io/openlux-api-guides/news/claude-analytics-api-null-fields-requery-reports/)：Claude 成本与用量报表的 model、product、context_window 可为空；重拉11月和12月数据并替换已存行。
 - 2026-12-28 · [Excel、Word、PPT、Outlook 里的 Claude 加载项怎么接入 Claude 中转 API：Gateway 地址、令牌与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/claude-for-excel-word-outlook-relay-api-gateway-setup/)：Excel、Word、PowerPoint、Outlook 里的 Claude 加载项（Claude for Microsoft 365）怎么接 Claude 中转 API：选 Cloud provider or gateway，网关地址不带 /v1，鉴权头保持 x-api-key，Outlook 能用哪些模型，以及 401、404、429、Enter model name 和跨域错误的排查。
 - 2026-12-27 · [Claude API 的 web_search 搜不到结果怎么办：200 响应里的 max_uses_exceeded、too_many_requests、query_too_long 与 400「未启用」逐项排查](https://a37836323.github.io/openlux-api-guides/news/claude-api-web-search-tool-result-error-max-uses-exceeded-fix/)：Claude API 的 web_search 没有返回搜索结果的逐项排查：200 响应里的 max_uses_exceeded、too_many_requests、query_too_long 等六个 error_code，以及 400 未启用、域名名单、encrypted_content 丢失和 pause_turn 续轮的改法。
 - 2026-12-26 · [Claude Files API 报 400 怎么办：上传的文件不能下载、file_id 和内容块类型不匹配、文件名不合规、生成的文件拿不到](https://a37836323.github.io/openlux-api-guides/news/claude-files-api-400-not-downloadable-invalid-file-type-fix/)：Claude Files API 报 400 的逐项排查：自己上传的文件不能下载、file_id 与 document / image / container_upload 不匹配、文件名含禁用字符、存储额度已满、旧分页参数失效，以及代码执行生成的文件为什么没有返回 file_id。
