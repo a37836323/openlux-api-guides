@@ -166,11 +166,11 @@ def check_web_search(message):
 
 ## 同专题文章
 
+- [Claude Analytics API 的 model 变成 null 后，成本报表集成要怎么修？](https://a37836323.github.io/openlux-api-guides/news/claude-analytics-api-null-fields-requery-reports/)
 - [Excel、Word、PPT、Outlook 里的 Claude 加载项怎么接入 Claude 中转 API：Gateway 地址、令牌与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/claude-for-excel-word-outlook-relay-api-gateway-setup/)
 - [Claude Files API 报 400 怎么办：上传的文件不能下载、file_id 和内容块类型不匹配、文件名不合规、生成的文件拿不到](https://a37836323.github.io/openlux-api-guides/news/claude-files-api-400-not-downloadable-invalid-file-type-fix/)
 - [Claude API 不调用工具、选错工具或参数类型不对怎么办：工具描述、strict、tool_choice 与并行调用逐项排查](https://a37836323.github.io/openlux-api-guides/news/claude-api-tool-not-called-wrong-parameters-fix/)
 - [Claude Message Batches 结果里有 errored、expired 或下载不到结果怎么办：异步校验、24 小时过期、29 天保留与 custom_id 对应](https://a37836323.github.io/openlux-api-guides/news/claude-message-batches-errored-expired-results-fix/)
 - [Claude API 发送 PDF 被拒或读不全怎么办：超过 100 / 600 页、加密 PDF、organization_media_urls_disabled 与 docx 不支持](https://a37836323.github.io/openlux-api-guides/news/claude-api-pdf-page-limit-encrypted-url-disabled-fix/)
-- [Claude Plugins API：Git 同步出新版本后，为什么成员仍在用旧版？](https://a37836323.github.io/openlux-api-guides/news/claude-plugins-api-git-sync-served-version/)
 
 [查看「Claude API 报错与迁移」全部文章](https://a37836323.github.io/openlux-api-guides/topics/claude-api/) · [全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
