@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "OpenAI API 报错与迁移 | OpenLux API 实战指南"
-description: "OpenAI API 报错与迁移：共 61 篇，按发布时间从新到旧排列。"
+description: "OpenAI API 报错与迁移：共 62 篇，按发布时间从新到旧排列。"
 permalink: /topics/openai-api/
 ---
 
 # OpenAI API 报错与迁移
 
-共 61 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 62 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-30 · [OpenAI file_search 检索不到内容、向量库文件卡在 in_progress 或 failed 怎么办：状态、last_error、过滤条件逐项排查](https://a37836323.github.io/openlux-api-guides/news/openai-file-search-vector-store-in-progress-failed-no-results-fix/)：OpenAI file_search 检索不到内容怎么办：先看向量库文件 status 是 completed、failed 还是 in_progress，按 last_error 处理，再用 vector_stores.search 直接搜，最后检查 filters、score_threshold 和 file_search_call。
 - 2026-12-28 · [OpenAI Code Interpreter 报 400「Container is expired.」、cfile_ 文件下载不到怎么办：20 分钟过期、重建容器与及时取回文件](https://a37836323.github.io/openlux-api-guides/news/openai-code-interpreter-container-expired-cfile-download-fix/)：OpenAI Responses API 的 Code Interpreter 报 400「Container is expired.」怎么办：容器闲置 20 分钟就过期且无法恢复，要新建容器、重新放入文件，并处理旧的 previous_response_id；cfile_ 文件要用容器接口下载，annotations 为空时改为列出容器文件。
 - 2026-12-25 · [OpenAI Webhook 验签失败、报 InvalidWebhookSignatureError 怎么办：原始请求体、签名密钥与时间戳逐项排查](https://a37836323.github.io/openlux-api-guides/news/openai-webhook-invalid-signature-error-fix/)：OpenAI Webhook 验签报 InvalidWebhookSignatureError 时，按报错原文区分签名不匹配与时间戳过旧：改用原始请求体、核对 whsec_ 签名密钥、检查 5 分钟时间差，附 Express、Flask、FastAPI 写法和诊断函数，依据 OpenAI 官方 Webhooks 指南与 SDK 源码。
 - 2026-12-22 · [OpenAI 结构化输出拿不到结果怎么办：parsed 是 None、返回 refusal、报 LengthFinishReasonError 或 JSON 只出一半](https://a37836323.github.io/openlux-api-guides/news/openai-structured-outputs-parsed-none-refusal-fix/)：OpenAI 结构化输出 parsed 或 output_parsed 为 None、返回 refusal、Python 报 LengthFinishReasonError 或 JSON 只有半截时，按拒绝、token 截断、内容过滤、phase 解析规则和 JSON 模式逐项排查的方法，字段与报错原文来自 OpenAI 官方文档。
