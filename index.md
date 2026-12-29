@@ -65,7 +65,7 @@ permalink: /
 
 ## 按专题浏览
 
-- [Claude Code 接入与报错](https://a37836323.github.io/openlux-api-guides/topics/claude-code/)（10 篇）
+- [Claude Code 接入与报错](https://a37836323.github.io/openlux-api-guides/topics/claude-code/)（11 篇）
 - [客户端接入：Cline、Codex CLI、Cherry Studio、n8n 等](https://a37836323.github.io/openlux-api-guides/topics/clients/)（35 篇）
 - [Claude API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/claude-api/)（63 篇）
 - [OpenAI API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/openai-api/)（61 篇）
@@ -82,6 +82,7 @@ permalink: /
 
 ## 最新 API 与模型动态
 
+- 2026-12-30 · [Claude Code 在 Dev Container / Docker 里怎么接入 Claude 中转 API：containerEnv、令牌传入与防火墙放行，报连不上、401 怎么办](./news/claude-code-devcontainer-docker-relay-api-setup/)
 - 2026-12-29 · [Claude API 代码执行报 execution_time_exceeded、output_file_too_large、unavailable 怎么办：错误码、容器过期与装不了包逐项排查](./news/claude-api-code-execution-time-exceeded-container-expired-fix/)
 - 2026-12-29 · [Claude Analytics API 的 model 变成 null 后，成本报表集成要怎么修？](./news/claude-analytics-api-null-fields-requery-reports/)
 - 2026-12-29 · [huggingface.js 的 InferenceClient 怎么接入 OpenAI 兼容中转 API：endpointUrl、Key 与模型设置，报 401、404 怎么办](./news/huggingface-js-inferenceclient-relay-api-endpointurl-setup/)
