@@ -67,7 +67,7 @@ permalink: /
 
 - [Claude Code 接入与报错](https://a37836323.github.io/openlux-api-guides/topics/claude-code/)（10 篇）
 - [客户端接入：Cline、Codex CLI、Cherry Studio、n8n 等](https://a37836323.github.io/openlux-api-guides/topics/clients/)（35 篇）
-- [Claude API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/claude-api/)（62 篇）
+- [Claude API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/claude-api/)（63 篇）
 - [OpenAI API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/openai-api/)（61 篇）
 - [Gemini API 报错与迁移](https://a37836323.github.io/openlux-api-guides/topics/gemini-api/)（29 篇）
 - [其他模型与通用实践](https://a37836323.github.io/openlux-api-guides/topics/general/)（54 篇）
@@ -82,8 +82,9 @@ permalink: /
 
 ## 最新 API 与模型动态
 
-- 2026-12-29 · [huggingface.js 的 InferenceClient 怎么接入 OpenAI 兼容中转 API：endpointUrl、Key 与模型设置，报 401、404 怎么办](./news/huggingface-js-inferenceclient-relay-api-endpointurl-setup/)
+- 2026-12-29 · [Claude API 代码执行报 execution_time_exceeded、output_file_too_large、unavailable 怎么办：错误码、容器过期与装不了包逐项排查](./news/claude-api-code-execution-time-exceeded-container-expired-fix/)
 - 2026-12-29 · [Claude Analytics API 的 model 变成 null 后，成本报表集成要怎么修？](./news/claude-analytics-api-null-fields-requery-reports/)
+- 2026-12-29 · [huggingface.js 的 InferenceClient 怎么接入 OpenAI 兼容中转 API：endpointUrl、Key 与模型设置，报 401、404 怎么办](./news/huggingface-js-inferenceclient-relay-api-endpointurl-setup/)
 - 2026-12-28 · [OpenAI Code Interpreter 报 400「Container is expired.」、cfile_ 文件下载不到怎么办：20 分钟过期、重建容器与及时取回文件](./news/openai-code-interpreter-container-expired-cfile-download-fix/)
 - 2026-12-28 · [Excel、Word、PPT、Outlook 里的 Claude 加载项怎么接入 Claude 中转 API：Gateway 地址、令牌与模型设置，报 401、404 怎么办](./news/claude-for-excel-word-outlook-relay-api-gateway-setup/)
 - 2026-12-27 · [Claude API 的 web_search 搜不到结果怎么办：200 响应里的 max_uses_exceeded、too_many_requests、query_too_long 与 400「未启用」逐项排查](./news/claude-api-web-search-tool-result-error-max-uses-exceeded-fix/)
