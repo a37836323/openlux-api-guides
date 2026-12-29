@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "Claude API 报错与迁移 | OpenLux API 实战指南"
-description: "Claude API 报错与迁移：共 62 篇，按发布时间从新到旧排列。"
+description: "Claude API 报错与迁移：共 63 篇，按发布时间从新到旧排列。"
 permalink: /topics/claude-api/
 ---
 
 # Claude API 报错与迁移
 
-共 62 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 63 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2026-12-29 · [Claude API 代码执行报 execution_time_exceeded、output_file_too_large、unavailable 怎么办：错误码、容器过期与装不了包逐项排查](https://a37836323.github.io/openlux-api-guides/news/claude-api-code-execution-time-exceeded-container-expired-fix/)：Claude API 的 code_execution 工具报 execution_time_exceeded、output_file_too_large、file_not_found 或 unavailable 怎么办：区分工具错误码、代码返回码和三种超时，处理容器过期、文件丢失与容器不能联网装包。
 - 2026-12-29 · [Claude Analytics API 的 model 变成 null 后，成本报表集成要怎么修？](https://a37836323.github.io/openlux-api-guides/news/claude-analytics-api-null-fields-requery-reports/)：Claude 成本与用量报表的 model、product、context_window 可为空；重拉11月和12月数据并替换已存行。
 - 2026-12-28 · [Excel、Word、PPT、Outlook 里的 Claude 加载项怎么接入 Claude 中转 API：Gateway 地址、令牌与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/claude-for-excel-word-outlook-relay-api-gateway-setup/)：Excel、Word、PowerPoint、Outlook 里的 Claude 加载项（Claude for Microsoft 365）怎么接 Claude 中转 API：选 Cloud provider or gateway，网关地址不带 /v1，鉴权头保持 x-api-key，Outlook 能用哪些模型，以及 401、404、429、Enter model name 和跨域错误的排查。
 - 2026-12-27 · [Claude API 的 web_search 搜不到结果怎么办：200 响应里的 max_uses_exceeded、too_many_requests、query_too_long 与 400「未启用」逐项排查](https://a37836323.github.io/openlux-api-guides/news/claude-api-web-search-tool-result-error-max-uses-exceeded-fix/)：Claude API 的 web_search 没有返回搜索结果的逐项排查：200 响应里的 max_uses_exceeded、too_many_requests、query_too_long 等六个 error_code，以及 400 未启用、域名名单、encrypted_content 丢失和 pause_turn 续轮的改法。
