@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://a37836323.github.io/openlux-api-guides/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://a37836323.github.io/openlux-api-guides/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/quickstart/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/organization-disabled/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/rate-limit-stream-retry/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/model-cost-per-success/</loc><lastmod>2026-08-24</lastmod></url>
-  <url><loc>https://a37836323.github.io/openlux-api-guides/news/huggingface-js-inferenceclient-relay-api-endpointurl-setup/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://a37836323.github.io/openlux-api-guides/news/claude-api-code-execution-time-exceeded-container-expired-fix/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/claude-analytics-api-null-fields-requery-reports/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://a37836323.github.io/openlux-api-guides/news/huggingface-js-inferenceclient-relay-api-endpointurl-setup/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/openai-code-interpreter-container-expired-cfile-download-fix/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/claude-for-excel-word-outlook-relay-api-gateway-setup/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://a37836323.github.io/openlux-api-guides/news/claude-api-web-search-tool-result-error-max-uses-exceeded-fix/</loc><lastmod>2026-12-27</lastmod></url>
