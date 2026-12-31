@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "OpenAI API 报错与迁移 | OpenLux API 实战指南"
-description: "OpenAI API 报错与迁移：共 64 篇，按发布时间从新到旧排列。"
+description: "OpenAI API 报错与迁移：共 65 篇，按发布时间从新到旧排列。"
 permalink: /topics/openai-api/
 ---
 
 # OpenAI API 报错与迁移
 
-共 64 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 65 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2027-01-01 · [OpenAI 推理摘要拿不到怎么办：summary 是空数组、报 400「must be verified to generate reasoning summaries」逐项排查](https://a37836323.github.io/openlux-api-guides/news/openai-responses-reasoning-summary-empty-not-verified-fix/)：OpenAI Responses API 的推理摘要 summary 是空数组，或报 400「Your organization must be verified to generate reasoning summaries」怎么办：参数写法、组织验证、空摘要处理与流式事件逐项排查。
 - 2026-12-31 · [Responses API 报 400「was provided without its required 'reasoning' item」怎么办：推理项丢失、历史截断、流式中断逐项排查](https://a37836323.github.io/openlux-api-guides/news/openai-responses-item-without-required-reasoning-item-fix/)：Responses API 报 400「was provided without its required 'reasoning' item」或「without its required following item」怎么办：按报错里的 msg_、fc_、rs_ ID 判断缺哪一项，修正历史保存、截断和流式中断，附 Python 代码和坏历史的抢救办法。
 - 2026-12-31 · [OpenAI Agents SDK TypeScript 版怎么接入 OpenAI 兼容 / Claude 中转 API：baseURL、setOpenAIAPI、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/openai-agents-sdk-typescript-relay-api-baseurl-setup/)：TypeScript / JavaScript 版 OpenAI Agents SDK（@openai/agents）接入 OpenAI 兼容中转 API 的步骤：OPENAI_BASE_URL、setDefaultOpenAIClient、setOpenAIAPI 切换 Chat Completions、GPT 与 Claude 混用、关闭追踪，以及 401、404 和漏写 /v1 的排查。
 - 2026-12-30 · [OpenAI file_search 检索不到内容、向量库文件卡在 in_progress 或 failed 怎么办：状态、last_error、过滤条件逐项排查](https://a37836323.github.io/openlux-api-guides/news/openai-file-search-vector-store-in-progress-failed-no-results-fix/)：OpenAI file_search 检索不到内容怎么办：先看向量库文件 status 是 completed、failed 还是 in_progress，按 last_error 处理，再用 vector_stores.search 直接搜，最后检查 filters、score_threshold 和 file_search_call。
