@@ -1,14 +1,15 @@
 ---
 layout: default
 title: "其他模型与通用实践 | OpenLux API 实战指南"
-description: "其他模型与通用实践：共 55 篇，按发布时间从新到旧排列。"
+description: "其他模型与通用实践：共 56 篇，按发布时间从新到旧排列。"
 permalink: /topics/general/
 ---
 
 # 其他模型与通用实践
 
-共 55 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
+共 56 篇，按发布时间从新到旧排列。[返回全部文章目录](https://a37836323.github.io/openlux-api-guides/news/)
 
+- 2027-01-02 · [Mistral Vibe CLI 怎么接入 OpenAI 兼容 / Claude 中转 API：config.toml 的 api_base、api_style 与 Key 设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/mistral-vibe-cli-relay-api-config-toml-setup/)：Mistral Vibe CLI 接入 OpenAI 兼容或 Claude 中转 API 的 config.toml 写法：api_base 什么时候带 /v1、api_style 怎么选、Key 放哪里，以及 401、404、缺少 Key 等报错的改法。
 - 2027-01-01 · [LangChain ChatGoogleGenerativeAI 怎么接入 Gemini 中转 API：base_url、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/langchain-chatgooglegenerativeai-gemini-relay-api-base-url-setup/)：LangChain 的 ChatGoogleGenerativeAI 接 Gemini 中转 API：base_url 只填根地址、不带 /v1 和 /v1beta，api_key 显式传中转令牌；附 init_chat_model 写法、验证方法，以及 401、404 Invalid URL、误走 Vertex 或 Interactions API 的排查。
 - 2026-12-29 · [huggingface.js 的 InferenceClient 怎么接入 OpenAI 兼容中转 API：endpointUrl、Key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/huggingface-js-inferenceclient-relay-api-endpointurl-setup/)：用 huggingface.js（@huggingface/inference 4.14.3）的 InferenceClient 接 OpenAI 兼容中转 API：endpointUrl、令牌、model 怎么填，/v1 拼接规则，503 默认立刻无限重发怎么关，服务端报错原文在哪看，以及 401、404 的排查。
 - 2026-12-27 · [huggingface_hub 的 InferenceClient 怎么接入 OpenAI 兼容中转 API：base_url、api_key 与模型设置，报 401、404 怎么办](https://a37836323.github.io/openlux-api-guides/news/huggingface-hub-inferenceclient-relay-api-base-url-setup/)：用 huggingface_hub 2.8.0 的 InferenceClient 接 OpenAI 兼容中转 API：base_url、api_key、model 怎么填，/v1 拼接规则，令牌没读到时会发出本机 Hugging Face token，向量和 json_schema 为什么不能照用，以及 401、404、超时的排查。
